@@ -24,7 +24,7 @@
 | Blocks | |
 |:------|-|
 | [Contraptions](./Contraptions) | <img src="https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/images/mod/3d/block/barrel.png" width="13" /> [Barrels](./Barrels) \| [Wooden Vat](./Wooden-Vat) \| <img src="https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/images/mod/3d/block/flask.png" width="13" /> [Flask](./Flask) \| [Distillery](./Distillery) \| [Rift Jar](./Rift-Jar) |
-| [Workstations](./Workstations) | [Drying Table](./Workstations#Drying-Table) + [Iron](./Workstations#Iron-Drying-Table) |
+| [Workstations](./Workstations) | <img src="https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/images/mod/3d/block/drying_table.png" width="13" /> [Drying Table](./Workstations#Drying-Table) + [Iron](./Workstations#Iron-Drying-Table) |
 | [Decoration](./Decoration-Blocks) | [Bottle Rack](./Decoration-Blocks#Bottle-Rack) |
 | [Technical](./Technical-Blocks) | [Placed Drinks](./Technical-Blocks#Placed-Drink) \| [Glitch](./Technical-Blocks#Glitch) |
 | Wood Types | [Juniper](./Plants#Juniper) ( [Leaves](./Juniper#Leaves) + [Flower](./Juniper#Flowering-Leaves) \| [Log](./Juniper#Log) + [Stripped](./Juniper#Stripped-Log) \| [Wood](./Juniper#Wood) + [Stripped](./Juniper#Stripped-Wood) \| [Planks](./Juniper#Planks) \| [Sign](./Juniper#Sign) \| [Door](./Juniper#Door) \| [Hanging Sign](./Juniper#Hanging-Sign) \| [Fence](./Juniper#Fence) \| [Fence Gate](./Juniper#Fence-Gate) \| [Trapdoor](./Juniper#Trapdoor) \| [Button](./Juniper#Button) \| [Slab](./Juniper#Slab) \| [Boat](./Juniper#Boat) \| [Chest Boat](./Juniper#Chest-Boat) ) |
