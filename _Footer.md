@@ -1,3 +1,4 @@
+![](https://github.com/Sollace/Psychedelicraft/blob/1.20.4/graphics/logo.png?raw=true)
 
 | Items | |
 |:------|-|
