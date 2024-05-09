@@ -19,7 +19,7 @@ Psychedelicraft is one of the oldest drug simulation mods for Minecraft. It intr
 
 <h1>
 <img src="https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/images/mod/3d/block/barrel.png" width="30" />
-<a href="./Wooden_Vat">Juicing, Mashing, and Fermenting</a>
+<a href="./Wooden-Vat">Juicing, Mashing, and Fermenting</a>
 </h1>
 
 <h1>
