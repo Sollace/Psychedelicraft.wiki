@@ -23,7 +23,7 @@
 
 | Blocks | |
 |:------|-|
-| [Contraptions](./Contraptions) | [Barrels](./Barrels) \| [Wooden Vat](./Wooden-Vat) \| [Flask](./Flask) \| [Distillery](./Distillery) \| [Rift Jar](./Rift-Jar) |
+| [Contraptions](./Contraptions) | <img src="https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/images/mod/3d/block/barrel.png" width="13" /> [Barrels](./Barrels) \| [Wooden Vat](./Wooden-Vat) \| <img src="https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/images/mod/3d/block/flask.png" width="13" /> [Flask](./Flask) \| [Distillery](./Distillery) \| [Rift Jar](./Rift-Jar) |
 | [Workstations](./Workstations) | [Drying Table](./Workstations#Drying-Table) + [Iron](./Workstations#Iron-Drying-Table) |
 | [Decoration](./Decoration-Blocks) | [Bottle Rack](./Decoration-Blocks#Bottle-Rack) |
 | [Technical](./Technical-Blocks) | [Placed Drinks](./Technical-Blocks#Placed-Drink) \| [Glitch](./Technical-Blocks#Glitch) |
