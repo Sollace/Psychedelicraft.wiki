@@ -19,7 +19,7 @@ Psychedelicraft is one of the oldest drug simulation mods for Minecraft. It intr
 
 <h1>
 <img src="https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/images/mod/3d/block/barrel.png" width="30" />
-<a href="./Alcohol_Preparation#Fermentation">Juicing, Mashing, and Fermenting</a>
+<a href="./Wooden_Vat">Juicing, Mashing, and Fermenting</a>
 </h1>
 
 <h1>
@@ -39,11 +39,11 @@ Psychedelicraft is one of the oldest drug simulation mods for Minecraft. It intr
 
 <h1>
 <img src="https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/images/mod/3d/block/drying_table.png" width="30" />
-<a href="./Drying_Table#Maturation">Drying, Snorting, and Smoking</a>
+<a href="./Drying_Table">Drying, Snorting, and Smoking</a>
 </h1>
 
 <h1>
 <img src="https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/images/mod/3d/block/drying_table.png" width="30" />
-<a href="./Drying_Table#Maturation">[Coming Soon]</a>
+<a href="./Drying_Table">[Coming Soon]</a>
 </h1>
 
