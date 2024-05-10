@@ -4,48 +4,33 @@
 
 <svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="250" height="130">
     <image href="../../images/recipe_grid/crafting.png" width="100%"></image>
+    <style type="text/css">
+           .left { x: 6.5% }
+           .right { x: 33.5% }
+           .center { x: 20% }
+           .top { y: 15% }
+           .middle { y: 41% }
+           .bottom { y: 67% }
+           .result { x: 77.5%; y: 41% }
+    </style>
 
-    <image id="result_slot"
-           href="../../images/mod/3d/block/wooden_vat.png"
-           x="77.5%" y="41%"
-           width="11%"></image>
+    <symbol id="planks" width="11%" height="22%">
+       <image href="../../images/item/planks.png" width="100%"></image>
+    </symbol>
+    <symbol id="iron_ingot" width="11%" height="22%">
+       <image href="../../images/item/iron_ingot.png" width="100%"></image>
+    </symbol>
+    <symbol id="wooden_vat" width="11%" height="22%">
+       <image href="../../images/mod/3d/block/wooden_vat.png" width="100%"></image>
+    </symbol>
 
-    <image id="input_top_left"
-           href="../../images/item/planks.png"
-           x="6.5%" y="15%"
-           width="11%"></image>
-    <image id="input_top"
-           href="../../images/"
-           x="20%" y="15%"
-           width="11%"></image>
-    <image id="input_top_right"
-           href="../../images/item/planks.png"
-           x="33.5%" y="15%"
-           width="11%"></image>
+    <use href="#wooden_vat" class="result" />
 
-    <image id="input_left"
-           href="../../images/item/iron_ingot.png"
-           x="6.5%" y="41%"
-           width="11%"></image>
-    <image id="input_middle"
-           href="../../images/"
-           x="20%" y="41%"
-           width="11%"></image>
-    <image id="input_right"
-           href="../../images/item/iron_ingot.png"
-           x="33.5%" y="41%"
-           width="11%"></image>
-
-    <image id="input_bottom_left"
-           href="../../images/item/planks.png"
-           x="6.5%" y="67%"
-           width="11%"></image>
-    <image id="input_bottom"
-           href="../../images/item/planks.png"
-           x="20%" y="67%"
-           width="11%"></image>
-    <image id="input_bottom_right"
-           href="../../images/item/planks.png"
-           x="33.5%" y="67%"
-           width="11%"></image>
+    <use href="#planks" class="top left" />
+    <use href="#planks" class="top right" />
+    <use href="#iron_ingot" class="middle left" />
+    <use href="#iron_ingot" class="middle right" />
+    <use href="#planks" class="bottom left" />
+    <use href="#planks" class="bottom center" />
+    <use href="#planks" class="bottom right" />
 </svg>
