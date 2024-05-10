@@ -7,6 +7,7 @@
 </table>
 
 
+
 The wooden vat is a large 3x3 open container that can store up to 32 buckets of any fluid. They are the primary means for creating the various juices and alcoholic worts available within Psychedelicraft.  
 
 Vats are also able to ferment worts into alcoholic beverages by leaving it in them for extended periods of time.  
@@ -17,7 +18,7 @@ Vats are also able to ferment worts into alcoholic beverages by leaving it in th
 
 ## Crafting
 
-![](https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/recipes/crafting/wooden_vat.svg)
+![wooden_vat](https://github.com/Sollace/Psychedelicraft/assets/6429283/9f215708-23ce-43a7-afe1-97909056557d)
 
 {{CraftBox
  |inputs=2 Iron ingots, 5 planks
