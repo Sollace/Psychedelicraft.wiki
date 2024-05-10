@@ -17,7 +17,8 @@ Vats are also able to ferment worts into alcoholic beverages by leaving it in th
 
 ## Crafting
 
-![](https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/images/recipe_grid/crafting.png)
+![](https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/recipes/crafting/wooden_vat.svg)
+
 {{CraftBox
  |inputs=2 Iron ingots, 5 planks
  |image = Wooden Vat.png}}
