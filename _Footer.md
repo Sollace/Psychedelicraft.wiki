@@ -23,7 +23,7 @@
 
 | Blocks | |
 |:------|-|
-| [Contraptions](./Contraptions) | <img src="https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/images/mod/3d/block/barrel.png" width="13" /> [Barrels](./Barrels) \| <img src="https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/images/mod/3d/block/wooden_vat.png" width="13" /> [Wooden Vat](./Wooden-Vat) \| <img src="https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/images/mod/3d/block/flask.png" width="13" /> [Flask](./Flask) \| [Distillery](./Distillery) \| [Rift Jar](./Rift-Jar) |
+| [Contraptions](./Contraptions) | <img src="https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/images/mod/3d/block/barrel.png" width="13" /> [Barrel](./Barrel) \| <img src="https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/images/mod/3d/block/wooden_vat.png" width="13" /> [Wooden Vat](./Wooden-Vat) \| <img src="https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/images/mod/3d/block/flask.png" width="13" /> [Flask](./Flask) \| [Distillery](./Distillery) \| [Rift Jar](./Rift-Jar) |
 | [Workstations](./Workstations) | <img src="https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/images/mod/3d/block/drying_table.png" width="13" /> [Drying Table](./Workstations#Drying-Table) + [Iron](./Workstations#Iron-Drying-Table) |
 | [Decoration](./Decoration-Blocks) | <img src="https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/images/mod/3d/block/bottle_rack.png" width="13" /> [Bottle Rack](./Decoration-Blocks#Bottle-Rack) |
 | [Technical](./Technical-Blocks) | [Placed Drinks](./Technical-Blocks#Placed-Drink) \| [Glitch](./Technical-Blocks#Glitch) |
