@@ -34,16 +34,16 @@ Psychedelicraft is one of the oldest drug simulation mods for Minecraft. It intr
 
 <h1>
 <img src="https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/images/mod/3d/block/bottle_rack.png" width="30" />
-<a href="./Bottle_Rack">Preserving</a>
+<a href="./Bottle-Rack">Preserving</a>
 </h1>
 
 <h1>
 <img src="https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/images/mod/3d/block/drying_table.png" width="30" />
-<a href="./Drying_Table">Drying, Snorting, and Smoking</a>
+<a href="./Drying-Table">Drying, Snorting, and Smoking</a>
 </h1>
 
 <h1>
 <img src="https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/images/mod/3d/block/drying_table.png" width="30" />
-<a href="./Drying_Table">[Coming Soon]</a>
+<a href="">[Coming Soon]</a>
 </h1>
 
