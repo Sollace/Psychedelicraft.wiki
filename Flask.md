@@ -38,8 +38,12 @@ The flask can be placed down on any solid blocks.
 When placed next to a [[distiller|Distiller]] the two will connect together with a pipe allowing the distiller to output it's contents into the flask.
 
 ## Inserting / Extracting Fluids
-[[File:Flask GUI.png|thumb]]
+
+<img align="right" src="https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/images/mod/2d/block/flask.png" height="300px" />
+
 Fluids will be deposited into the flask by an attached distillery as it processes fluids. These fluids can be extracted from the flask by placing any empty fluid container into the extraction slot (bottom right of the gui). Fluids can also be inserted by placing a filled fluid container in the input slot (top left of the gui).
+
+<br clear="right" />
 
 ## Redstone Interactions
 
