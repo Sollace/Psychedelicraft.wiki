@@ -148,8 +148,8 @@
 <img src="https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/images/mod/3d/block/barrel.png" width="13" /> [[Barrel|Barrel]]
 \| <img src="https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/images/mod/3d/block/wooden_vat.png" width="13" /> [[Wooden Vat|Wooden-Vat]]
 \| <img src="https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/images/mod/3d/block/flask.png" width="13" /> [[Flask|Flask]]
-\| <img src="https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/images/mod/3d/block/distiller.png" width="13" /> [[Flask|Flask]] [[Distiller|Distiller]]
-\| <img src="https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/images/mod/3d/block/rift_jar.png" width="13" /> [[Flask|Flask]][[Rift Jar|Rift-Jar]]
+\| <img src="https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/images/mod/3d/block/distiller.png" width="13" /> [[Distiller|Distiller]]
+\| <img src="https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/images/mod/3d/block/rift_jar.png" width="13" /> [[Rift Jar|Rift-Jar]]
 
 <tr><td>[[Workstations|Workstations]]</td><td>
 
