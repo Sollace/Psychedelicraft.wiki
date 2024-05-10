@@ -8,14 +8,14 @@
            .left { x: 6.5% }
            .right { x: 33.5% }
            .center { x: 20% }
-           .top { y: 15% }
-           .middle { y: 41% }
+           .top { y: 14% }
+           .middle { y: 40% }
            .bottom { y: 67% }
            .result { x: 77.5%; y: 41% }
     </style>
 
     <symbol id="planks" width="11%" height="22%">
-       <image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAA00lEQVQ4y31TMQ4CMQzzg9iZ7wFILMxIt/ABZiZ2FsSGeMKtzHysyJVcGRMYfGmTqImdHJ7XfVsuu0b7us9f+Oe/HacGHvQIQefjvBmPZlx35hCoEmWVJOQjvQN+TvO6g2fdD9tVh2I6u58W4sgKyTN9ToUx3j8oKCDreiRV5cP5eQUJWgnpuiC5pgYZzxz4nL1KNfvUo3fgo8t2c4RupREqdavZZ3x04ByrPfCY74QAzTu1UIVqLzwXv3Y82801F+CJ+R/4HlT6DA2Sm+vhmlT78QZ+7nLGaC/6FAAAAABJRU5ErkJggg==" width="100%"></image>
+       <image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAMAAABEpIrGAAAAQlBMVEUBAAB9YTadgkytjVRmTyu2kl6Uc0DAm2F2Xz1wXDZJOiY7Lhp8ZT9NPic/NB5gSipFOCJRPyNmVTEyJxYpIBFCMxwg1OLgAAAAAXRSTlMAQObYZgAAAYhJREFUeNqUjlUCAwAIQidPZHH/+667/ZNe/Hkl8YFusKV+Q4+QksL4VbhH2CXspPVIgx21ZOPD59tuCZLi1AFIVTzRKOlBJDO+bFmuSFpCSdkapctDvN5sK6MSRFlAEPT2USszq/tf9WP5953ZBwK0K6BaX4A0x8fbsWxN9QiYuIfkGQ2Btzd8BG2SDn0QO1fCgC+vb2/HpImY2Vw3ovZOHEHvyL6nRVTnUrkRtdax3QlfIkWaWtBiakdwmLoHJEQ9rMXWDBe5JbcTKjhcmNwFgHl0NM0OezB7D5dN3WSWGBD8nJolqQ/ucGEeu0wFX2AzW45ZmZhxmPDpFBXNyloIyUXVO+Pe8UkCWNKSJTe7s2PWgU9TZJ8S6Liug/fugVr7cF1TzEAf3V0Un0UxUGmvu0abRZvZFTg5EYLYAYn59ZQQzQ6DKToMBFEXiUvSY5MdsqZHEHmTWYKUvMvE6J2IKoLWik0USforzpWjblOEaClPPyOunDlGnL+gs4u7aZr/TrLm0//hEwBAHNvFtKDUAAAAAElFTkSuQmCC" width="100%"></image>
     </symbol>
     <symbol id="iron_ingot" width="11%" height="22%">
        <image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAhElEQVQ4y9WSwQnAIBAEbcpefFmEJViNJdmNYQ82OeVUzCdkYfEgzhhinPtNYowNfQWhpRRpSqkdQbXWrqZkBy0lgJAdxDKYRcJTVxIdgmC8949glIxQzllAFLMpoMSCWL33FtDID7gC8QygwPoWKLFeV0MdOF4lJVhDCHto9hMdQZ/nAqzufev6TWmcAAAAAElFTkSuQmCC" width="100%"></image>
