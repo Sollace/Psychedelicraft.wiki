@@ -1,5 +1,5 @@
 <table align="right">
-<tr><td colspan="2"><img src="https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/images/mod/3d/block/barrel.png" height="300px" /></td></tr>
+<tr><td colspan="2"><img src="https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/images/mod/3d/block/wooden_vat.png" height="300px" /></td></tr>
 <tr><td>ID</td><td>psychedelicraft:mash_tub</td></tr>
 <tr><td>Type</td><td>Block</td></tr>
 <tr><td>Category</td><td>Contraption</td></tr>
@@ -16,6 +16,8 @@ Vats are also able to ferment worts into alcoholic beverages by leaving it in th
 # Obtaining
 
 ## Crafting
+
+![](https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/images/recipe_grid/crafting.png)
 {{CraftBox
  |inputs=2 Iron ingots, 5 planks
  |image = Wooden Vat.png}}
