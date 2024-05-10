@@ -1,12 +1,18 @@
 <table align="right">
 <tr><td colspan="2"><img src="https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/images/mod/3d/block/wooden_vat.png" height="300px" /></td></tr>
 <tr><td>ID</td><td>psychedelicraft:mash_tub</td></tr>
-<tr><td>Type</td><td>Block</td></tr>
+<tr><td>Type</td><td>
+
+[Block](https://minecraft.wiki/w/Block)
+
+</td></tr>
 <tr><td>Category</td><td>Contraption</td></tr>
-<tr><td>Capacity</td><td>16000ml (16 buckets)</td></tr>
+<tr><td>Capacity</td><td>
+
+16000ml (16 [buckets](https://minecraft.wiki/w/Bucket))
+
+</td></tr>
 </table>
-
-
 
 The wooden vat is a large 3x3 open container that can store up to 32 buckets of any fluid. They are the primary means for creating the various juices and alcoholic worts available within Psychedelicraft.  
 
@@ -18,11 +24,10 @@ Vats are also able to ferment worts into alcoholic beverages by leaving it in th
 
 ## Crafting
 
-![wooden_vat](https://github.com/Sollace/Psychedelicraft/assets/6429283/9f215708-23ce-43a7-afe1-97909056557d)
+| Ingredients | [Crafting](https://minecraft.wiki/w/Crafting) Recipe |
+| ----------- | --------------- |
+| [Planks](https://minecraft.wiki/w/Overworld_Planks) + [Iron Ingot](https://minecraft.wiki/w/Iron_Ingot) | ![wooden_vat](https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/recipes/crafting/wooden_vat.svg?1) |
 
-{{CraftBox
- |inputs=2 Iron ingots, 5 planks
- |image = Wooden Vat.png}}
 
 # Usage
 
