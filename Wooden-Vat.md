@@ -9,7 +9,7 @@
 <tr><td>Category</td><td>Contraption</td></tr>
 <tr><td>Capacity</td><td>
 
-16000ml (16 [buckets](https://minecraft.wiki/w/Bucket))
+32000ml (32 [buckets](https://minecraft.wiki/w/Bucket))
 
 </td></tr>
 </table>
