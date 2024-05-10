@@ -24,12 +24,12 @@ Psychedelicraft is one of the oldest drug simulation mods for Minecraft. It intr
 
 <h1>
 <img src="https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/images/mod/3d/block/barrel.png" width="30" />
-<a href="./Alcohol_Preparation#Maturation">Maturing</a>
+<a href="./Barrel">Maturing</a>
 </h1>
 
 <h1>
 <img src="https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/images/mod/3d/block/flask.png" width="30" />
-<a href="./Alcohol_Preparation#Distillation">Distilling</a>
+<a href="./Distiller">Distilling</a>
 </h1>
 
 <h1>
