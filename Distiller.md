@@ -24,7 +24,7 @@ The Distiller is part of the family of fluid contraptions added by Psychedelicra
 
 | Ingredients | [Crafting](https://minecraft.wiki/w/Crafting) Recipe |
 | ----------- | --------------- |
-| [[Flask|Flask]] + [Iron Ingot](https://minecraft.wiki/w/Iron_Ingot) | ![wooden_vat](https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/recipes/crafting/distiller.svg?1) |
+| [Flask](./Flask) + [Iron Ingot](https://minecraft.wiki/w/Iron_Ingot) | ![wooden_vat](https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/recipes/crafting/distiller.svg?1) |
 
 
 # Usage
