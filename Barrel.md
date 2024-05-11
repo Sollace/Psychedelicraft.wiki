@@ -54,7 +54,28 @@ Hoppers can interact with barrels in the same way as other contraptions. See the
 
 ## Maturation
 
-Wine deposited into the barrel [[mature|Alcohol_Preparation#Maturation]] in steps of 30 minutes (or every 36000 Minecraft ticks, or 1.5 full Minecraft days, or approximately 3 Minecraft days with sleep), starting from Grape Juice.
+Any [[fermentable fluids|Fermentable-Fluids]] placed into the barrel will slowly [[mature|Alcohol_Preparation#Maturation]] over time. The exact maturation rate depends on the fluid used, but for the most part they will all proceed in steps where very 40 minutes (48,000 ticks) they will increase their maturity by 1.
+
+Exceptions to this rule are [[Wheat Hop|#Wheat-Hop]] and [[Agave Juice|#Agave]] which progress faster with 30 minute (36,000 tick) steps.
+
+Upon reaching certain maturity values, the drinks will then take on a different appearance or name.
+
+> [!NOTE]
+> The tables below are for the [[wine|Fermentable-Fluids#Red-Grapes]].
+> For updated details on the maturation speed and appearances of other liquids, check the main [[fermentable fluids|Fermentable-Fluids#Red-Grapes]] page instead.
+
+### Drink name per time matured (1.20.2 and later)
+
+| Time | Day | Stage |
+| ---- | --- | ----- |
+| After placement | 0 | Wine Grape Wash |
+| 30 Minutes | 1 (young) | Young Grape Wine |
+| 90 Minutes | 4 (aged) | Slightly Aged Grape Wine |
+| 240 Minutes | 8 (mature) | Aged Grape Wine |
+| 420 Minutes | 14 (Very Mature) | Well Aged Grape Wine |
+| 480 Minutes | 16 (Very Mature) | Grape Vinegar |
+
+### Drink name per time matured (before 1.20.2)
 
 | Real Time     | Full Days | Days With Sleep | Stage |
 | ------------- | --------- | --------------- | ----- |
@@ -69,15 +90,4 @@ Wine deposited into the barrel [[mature|Alcohol_Preparation#Maturation]] in step
 | 240 minutes   | 12        | 23              | psDrink.wine.16 |
 | 255 minutes   | 12.75     | 24-25           | psDrink.wine.17 |
 
-## Maturation in 1.20.2
 
-Wine grape wash when deposited in a barrel initially matures first step in 30 minutes then increasing in duration until it reaches the last stage which matures in 1 hour.
-
-| Time | Day | Stage |
-| ---- | --- | ----- |
-| After placement | 0 | Wine Grape Wash |
-| 30 Minutes | 1 (young) | Young Grape Wine |
-| 90 Minutes | 4 (aged) | Slightly Aged Grape Wine |
-| 240 Minutes | 8 (mature) | Aged Grape Wine |
-| 420 Minutes | 14 (Very Mature) | Well Aged Grape Wine |
-| 480 Minutes | 16 (Very Mature) | Grape Vinegar |
