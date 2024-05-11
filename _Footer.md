@@ -158,7 +158,7 @@
 
 <tr><td>[[Decoration|Decoration-Blocks]]</td><td>
 
-<img src="https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/images/mod/3d/block/bottle_rack.png" width="13" /> [[Bottle Rack|Decoration-Blocks#Bottle-Rack]]
+<img src="https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/images/mod/3d/block/bottle_rack.png" width="13" /> [[Bottle Rack]]
 
 <tr><td>[[Technical|Technical-Blocks]]</td><td>
 
