@@ -153,8 +153,8 @@
 
 <tr><td>[[Workstations|Workstations]]</td><td>
 
-<img src="https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/images/mod/3d/block/drying_table.png" width="13" /> [[Drying Table|Workstations#Drying-Table]]
-\+ [[Iron|Workstations#Iron-Drying-Table]]
+<img src="https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/images/mod/3d/block/drying_table.png" width="13" /> [[Drying Table]]
+\+ [[Iron Drying Table]]
 
 <tr><td>[[Decoration|Decoration-Blocks]]</td><td>
 
