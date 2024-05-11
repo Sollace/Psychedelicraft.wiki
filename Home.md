@@ -43,7 +43,7 @@ Psychedelicraft is one of the oldest drug simulation mods for Minecraft. It intr
 </h1>
 
 <h1>
-<img src="https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/images/mod/3d/block/drying_table.png" width="30" />
+<img src="https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/images/mod/3d/block/burner.png" width="30" />
 <a href="">[Coming Soon]</a>
 </h1>
 
