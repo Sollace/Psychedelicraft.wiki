@@ -195,11 +195,11 @@
 
 <tr><td>Coming Soon</td><td>
 
-[[Tray|Chem#Tray]]
-\| [[Bunsen Burner|Chem#Bunsen-Burner]]
-\| [[Beaker|Chem#Beaker]]
-\| [[Evaporator|Chem#Evaporator]]
-\| [[Condenser|Chem#Condenser]]
+<img src="https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/images/mod/3d/block/tray.png" width="13" /> [[Tray|Chem#Tray]]
+\| <img src="https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/images/mod/3d/block/burner.png" width="13" /> [[Bunsen Burner|Chem#Bunsen-Burner]]
+\| [?] [[Beaker|Chem#Beaker]]
+\| [?] [[Evaporator|Chem#Evaporator]]
+\| [?] [[Condenser|Chem#Condenser]]
 
 </td></tr></table></details>
 
