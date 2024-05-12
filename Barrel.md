@@ -54,7 +54,7 @@ Hoppers can interact with barrels in the same way as other contraptions. See the
 
 ## Maturation
 
-Any [[fermentable fluids|Fermentable-Fluids]] placed into the barrel will slowly [[mature|Alcohol_Preparation#Maturation]] over time. The exact maturation rate depends on the fluid used, but for the most part they will all proceed in steps where very 40 minutes (48,000 ticks) they will increase their maturity by 1.
+After fermentation, and [[fermented fluids|Fermentable-Fluids]] placed into the barrel will slowly [[mature|Alcohol_Preparation#Maturation]] over time. The exact maturation rate depends on the fluid used, but for the most part they will all proceed in steps where very 40 minutes (48,000 ticks) they will increase their maturity by 1.
 
 Exceptions to this rule are [[Wheat Hop|#Wheat-Hop]] and [[Agave Juice|#Agave]] which progress faster with 30 minute (36,000 tick) steps.
 
