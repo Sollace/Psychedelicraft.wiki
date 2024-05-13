@@ -1,0 +1,12 @@
+width="250" height="130" viewport="0 0 250 130">
+
+<style type="text/css">
+    * { image-rendering: crisp-edges; }
+    .left { x: 6.5% }
+    .right { x: 33.5% }
+    .center { x: 20% }
+    .top { y: 14% }
+    .middle { y: 40% }
+    .bottom { y: 67% }
+    .result { x: 77.5%; y: 41% }
+</style>

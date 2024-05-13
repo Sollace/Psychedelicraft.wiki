@@ -1,0 +1,84 @@
+ 
+recipe "barrel" "crafting"
+    image "recipe_grid/crafting" "100%"
+    result "oak_barrel"
+
+    input "iron_ingot" "top center"
+    input "oak_planks" "middle left"
+    input "oak_planks" "middle right"
+    input "stick" "bottom left"
+    input "oak_planks" "bottom center"
+    input "stick" "bottom right"
+
+recipe "bottle_rack" "crafting"
+    image "recipe_grid/crafting" "100%"
+    result "bottle_rack"
+
+    input "stick" "top left"
+    input "stick" "middle left"
+    input "stick" "top right"
+    input "stick" "middle right"
+
+    input "oak_planks" "top center"
+    input "oak_planks" "middle center"
+
+    input "oak_log" "bottom left"
+    input "oak_log" "bottom right"
+
+recipe "distiller" "crafting"
+    image "recipe_grid/crafting" "100%"
+    result "distiller"
+
+    input "iron_ingot" "top center"
+    input "iron_ingot" "middle left"
+    input "iron_ingot" "top left"
+    input "flask" "middle center"
+
+recipe "flask" "crafting"
+    image "recipe_grid/crafting" "100%"
+    result "distiller"
+
+    input "copper_ingot" "top center"
+    input "copper_ingot" "middle left"
+    input "copper_ingot" "middle right"
+    input "glass" "middle center"
+    input "copper_ingot" "bottom left"
+    input "copper_ingot" "bottom center"
+    input "copper_ingot" "bottom right"
+
+recipe "rift_jar" "crafting"
+    image "recipe_grid/crafting" "100%"
+    result "rift_jar"
+
+    input "oak_planks" "top center"
+    input "glass" "top left"
+    input "glass" "top right"
+    input "glass" "middle center"
+    input "gold_ingot" "middle left"
+    input "iron_ingot" "bottom center"
+
+    input "glass" "bottom right"
+    input "glass" "bottom left"
+
+recipe "drying_table" "crafting"
+    image "recipe_grid/crafting" "100%"
+    result "drying_table"
+
+    input "oak_planks" "middle left"
+    input "oak_planks" "middle right"
+    input "oak_planks" "bottom left"
+    input "oak_planks" "bottom right"
+    input "oak_planks" "middle center"
+    input "redstone" "bottom center"
+
+recipe "wooden_vat" "crafting"
+    image "recipe_grid/crafting" "100%"
+    result "wooden_vat"
+
+    input "oak_planks" "top left"
+    input "oak_planks" "top right"
+    input "iron_ingot" "middle left"
+    input "iron_ingot" "middle right"
+    input "oak_planks" "bottom left"
+    input "oak_planks" "bottom right"
+    input "oak_planks" "bottom center"
