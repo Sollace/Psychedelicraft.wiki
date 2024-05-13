@@ -96,3 +96,14 @@ recipe "dried_peyote" "crafting"
     input "peyote" "bottom left"
     input "peyote" "bottom center"
     input "peyote" "bottom right"
+
+for container in wooden_mug shot_glass glass_chalice stone_cup bottle; do
+    recipe "peyote_juice_in_$container" "crafting"
+        image "recipe_grid/crafting" "100%"
+        result $container
+
+        input "dried_peyote" "top left"
+        input "dried_peyote" "top center"
+        input $container "middle center"
+        input "water_bucket" "bottom center";
+done
