@@ -1,30 +1,37 @@
 #!/bin/bash
 
-directory_sources="../images/mod/3d/item ../../Psychedelicraft/src/main/resources/assets/psychedelicraft/textures/item ../images";
-jar_sources='../../minecraft-1.20.1-client.jar';
+directory_sources=(
+    ../images/mod/3d/item
+    ../../Psychedelicraft/src/main/resources/assets/psychedelicraft/textures/item
+    ../images
+);
+jar_sources=(
+    ../../minecraft-1.20.1-client.jar
+);
 
 string_contains() { case "$1" in "*$0*") return 0;; *) return 1;; esac; }
-to_camel_case() { echo $(sed 's/.*/\L&/; s/[a-z]*/\u&/g' <<<"$1"); }
+# shellcheck disable=SC2005
+to_camel_case() { echo "$(sed 's/.*/\L&/; s/[a-z]*/\u&/g' <<<"$1")"; }
 get_sprite() {
     identifier=$1;
     cache_loc=".sprite_cache/$identifier";
     if [ ! -f ".sprite_cache/$identifier" ]; then
-        mkdir -p $(dirname "$cache_loc");
-        for source in $directory_sources; do
+        mkdir -p "$(dirname "$cache_loc")";
+        for source in "${directory_sources[@]}"; do
             file="$source/$identifier.png";
             if [ -f "$file" ]; then
                 base64 --wrap=0 "$file" > "$cache_loc";
             fi
         done
         if [ ! -f ".sprite_cache/$identifier" ]; then
-            for source in $jar_sources; do
-                if [[ -n `unzip -Z "$source" "assets/minecraft/textures/item/$identifier.png" 2>/dev/null` ]]; then
+            for source in "${jar_sources[@]}"; do
+                if [[ -n $(unzip -Z "$source" "assets/minecraft/textures/item/$identifier.png" 2>/dev/null) ]]; then
                     unzip -p "$source" "assets/minecraft/textures/item/$identifier.png" | base64 --wrap=0 > "$cache_loc";
                 fi
             done
         fi
         if [ ! -f ".sprite_cache/$identifier" ]; then
-            curl https://minecraft.wiki/images/Invicon_$(to_camel_case $identifier).png?format=png | base64 --wrap=0 > "$cache_loc";
+            curl "https://minecraft.wiki/images/Invicon_$(to_camel_case "$identifier").png?format=png" | base64 --wrap=0 > "$cache_loc";
         fi
     fi
 
@@ -37,7 +44,7 @@ build() {
 
     if [ -d .temp ]; then rm -rf .temp; fi
     mkdir .temp;
-
+# shellcheck disable=SC2329
     recipe() {
         if [ -d .temp ]; then rm -rf .temp; fi
         mkdir .temp;
@@ -45,42 +52,47 @@ build() {
         _type=$2;
         _output=$_type/$1.svg;
         if [ -f "$_output" ]; then rm "$_output"; fi
-
-        echo '<?xml version="1.0" encoding="UTF-8" standalone="no"?>' > "$_output";
-        echo '<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">' >> "$_output";
-        echo '<svg xmlns="http://www.w3.org/2000/svg" version="1.1" ' >> "$_output";
-
-        cat "$_type.template" >> "$_output";
+        {
+            echo '<?xml version="1.0" encoding="UTF-8" standalone="no"?>';
+            echo '<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">';
+            echo '<svg xmlns="http://www.w3.org/2000/svg" version="1.1" ';
+            cat "$_type.template";
+        } >> "$_output";
     }
-
+# shellcheck disable=SC2329
     image() {
-        echo -n "<image width=\"$2\" href=\"" >> "$_output";
-        echo -n "data:image/png;base64," >> "$_output";
-        $(get_sprite "$1" >> "$_output");
-        echo "\" />" >> "$_output";
+        {
+            echo -n "<image width=\"$2\" href=\"";
+            echo -n "data:image/png;base64,";
+            get_sprite "$1";
+            echo "\" />";
+        } >> "$_output";
     }
-    ingredients() {
-        for i in $1; do ingredient $i; done
-    }
+# shellcheck disable=SC2329
     ingredient() {
-        if [ ! -f .temp/$1 ]; then
-            echo $1 > .temp/$1;
-            echo -n "<symbol id=\"$1\" width=\"11%\" height=\"22%\"><image width=\"100%\" href=\"" >> "$_output";
-            echo -n "data:image/png;base64," >> "$_output";
-            $(get_sprite "$1" >> "$_output");
-            echo "\" /></symbol>" >> "$_output";
+        if [ ! -f ".temp/$1" ]; then
+            echo "$1" > ".temp/$1";
+            {
+                echo -n "<symbol id=\"$1\" width=\"11%\" height=\"22%\"><image width=\"100%\" href=\"";
+                echo -n "data:image/png;base64,";
+                get_sprite "$1";
+                echo "\" /></symbol>";
+            } >> "$_output";
         fi
     }
+# shellcheck disable=SC2329
     input() {
-        ingredient $1;
+        ingredient "$1";
         echo "<use href=\"#$1\" class=\"$2\" />" >> "$_output";
     }
+# shellcheck disable=SC2329
     result() {
-        ingredient $1;
+        ingredient "$1";
         echo "<use href=\"#$1\" class=\"result\" />" >> "$_output";
     }
 
-    . $_input;
+# shellcheck disable=SC1090
+    . "$_input";
 
     if [ -f "$_output" ]; then echo "</svg>" >> "$_output"; fi
     if [ -d .temp ]; then rm -rf .temp; fi
@@ -92,7 +104,7 @@ if [[ ! "$1" == "get_sprite" ]] && [[ ! "$1" == "build" ]]; then
     echo " get_sprite [identifier] Finds and returns the base64 contents of the file matching the requested id";
     echo " build [template] Builds the recipe templates";
 else
-    $1 $2;
+    $1 "$2";
 fi
 
 
