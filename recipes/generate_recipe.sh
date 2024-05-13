@@ -10,8 +10,7 @@ jar_sources=(
 );
 
 string_contains() { case "$1" in "*$0*") return 0;; *) return 1;; esac; }
-# shellcheck disable=SC2005
-to_camel_case() { echo "$(sed 's/.*/\L&/; s/[a-z]*/\u&/g' <<<"$1")"; }
+to_camel_case() { sed 's/.*/\L&/; s/[a-z]*/\u&/g' <<<"$1"; }
 get_sprite() {
     identifier=$1;
     cache_loc=".sprite_cache/$identifier";
@@ -31,7 +30,7 @@ get_sprite() {
             done
         fi
         if [ ! -f ".sprite_cache/$identifier" ]; then
-            curl "https://minecraft.wiki/images/Invicon_$(to_camel_case "$identifier").png?format=png" | base64 --wrap=0 > "$cache_loc";
+            curl --silent "https://minecraft.wiki/images/Invicon_$(to_camel_case "$identifier").png?format=png" | base64 --wrap=0 > "$cache_loc";
         fi
     fi
 
