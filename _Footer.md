@@ -108,7 +108,7 @@
 
 [[Peyote|Plants#Peyote]] (
 ![](https://github.com/Sollace/Psychedelicraft/blob/1.20.4/src/main/resources/assets/psychedelicraft/textures/item/peyote.png) [[Peyote|Peyote]]
-\+ ![](https://github.com/Sollace/Psychedelicraft/blob/1.20.4/src/main/resources/assets/psychedelicraft/textures/item/dried_peyote.png) [[Dried|Peyote#Dried]]
+\+ ![](https://github.com/Sollace/Psychedelicraft/blob/1.20.4/src/main/resources/assets/psychedelicraft/textures/item/dried_peyote.png) [[Dried|Peyote#drying]]
 )
 
 <tr><td></td><td>
