@@ -1,4 +1,10 @@
- 
+dye_colors=(
+    white light_gray gray black brown red orange yellow lime green cyan light_blue blue purple magenta pink
+);
+recepticals=(
+    wooden_mug shot_glass glass_chalice stone_cup bottle
+);
+
 recipe "barrel" "crafting"
     image "recipe_grid/crafting" "100%"
     result "oak_barrel"
@@ -108,7 +114,7 @@ recipe "hash_muffin" "crafting"
     input "wheat" "middle right"
     inputRow dried_cannabis_leaf bottom
 
-for container in wooden_mug shot_glass glass_chalice stone_cup bottle; do
+for container in "${recepticals[@]}"; do
     recipe "peyote_juice_in_$container" "crafting"
         image "recipe_grid/crafting" "100%"
         result $container
@@ -153,3 +159,15 @@ recipe "shot_glass" "crafting"
     result "shot_glass"
 
     input "glass" "middle center"
+
+for color in "${dye_colors[@]}"; do
+    recipe "${color}_bottle" "crafting"
+        image "recipe_grid/crafting" "100%"
+        result "${color}_bottle"
+
+        input "${color}_stained_glass" "top center"
+        input "${color}_stained_glass" "middle left"
+
+        input "${color}_stained_glass" "middle right"
+        inputRow "${color}_stained_glass" bottom;
+done

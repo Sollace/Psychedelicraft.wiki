@@ -2,6 +2,7 @@
 
 directory_sources=(
     ../images/mod/3d/item
+    ../images/mod/2d/item
     ../../Psychedelicraft/src/main/resources/assets/psychedelicraft/textures/item
     ../images
 );
