@@ -97,6 +97,20 @@ recipe "dried_peyote" "crafting"
     input "peyote" "bottom center"
     input "peyote" "bottom right"
 
+recipe "hash_muffin" "crafting"
+    image "recipe_grid/crafting" "100%"
+    result "hash_muffin"
+
+    input "dried_cannabis_leaf" "top left"
+    input "dried_cannabis_leaf" "top center"
+    input "dried_cannabis_leaf" "top right"
+    input "wheat" "middle left"
+    input "cocoa_beans" "middle center"
+    input "wheat" "middle right"
+    input "dried_cannabis_leaf" "bottom left"
+    input "dried_cannabis_leaf" "bottom center"
+    input "dried_cannabis_leaf" "bottom right"
+
 for container in wooden_mug shot_glass glass_chalice stone_cup bottle; do
     recipe "peyote_juice_in_$container" "crafting"
         image "recipe_grid/crafting" "100%"
@@ -107,3 +121,4 @@ for container in wooden_mug shot_glass glass_chalice stone_cup bottle; do
         input $container "middle center"
         input "water_bucket" "bottom center";
 done
+
