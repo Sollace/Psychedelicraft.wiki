@@ -119,3 +119,37 @@ for container in wooden_mug shot_glass glass_chalice stone_cup bottle; do
         input "water_bucket" "bottom center";
 done
 
+recipe "wooden_mug" "crafting"
+    image "recipe_grid/crafting" "100%"
+    result "wooden_mug"
+
+    input "oak_planks" "top left"
+    input "oak_planks" "middle left"
+    input "oak_planks" "top right"
+    input "oak_planks" "middle right"
+    inputRow "oak_planks" bottom
+
+recipe "stone_cup" "crafting"
+    image "recipe_grid/crafting" "100%"
+    result "stone_cup"
+
+    input "clay_ball" "top left"
+    input "clay_ball" "middle left"
+    input "clay_ball" "top right"
+    input "clay_ball" "middle right"
+    inputRow "clay_ball" bottom
+
+recipe "glass_chalice" "crafting"
+    image "recipe_grid/crafting" "100%"
+    result "glass_chalice"
+
+    input "glass" "top left"
+    input "glass" "top right"
+    input "glass" "middle center"
+    input "glass" "bottom center"
+
+recipe "shot_glass" "crafting"
+    image "recipe_grid/crafting" "100%"
+    result "shot_glass"
+
+    input "glass" "middle center"
