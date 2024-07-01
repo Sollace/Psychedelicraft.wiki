@@ -68,6 +68,12 @@ Note if you add the wrong ingredients, or mess up the recipe, conversion will fa
 | minecraft:wheat | 7 | -> | Wheat Wort |
 
 # Fermentation
+
 Worts placed in a vat will begin to ferment over time.  
 
 
+# Advancements
+
+| Icon | [Advancement](https://minecraft.wiki/w/Advancement) | In-Game Description | Parent | Actual Requirements (if different) | Resource Location |
+| ---- | --------------------------------------------------- | ------------------- | ------ | ---------------------------------- | ----------------- |
+| <img src="https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/images/mod/3d/block/wooden_vat.png" width="32" /> | Get mashin' | Make a vat | Psychedelicraft | | psychedelicraft:make_mash_tub |
