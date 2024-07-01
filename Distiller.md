@@ -60,3 +60,10 @@ Much like [[flasks||Flask], fluids can be deposited into the distiller to contin
 | DOWN             | Insert           | Input, Output    |         |
 | EAST             | Insert           | Input            | Filled fluid containers are inserted and empty ones are removed |
 | WEST             | Insert           | Output           | Empty fluid containers are inserted and empty ones are removed |
+
+
+# Advancements
+
+| Icon | [Advancement](https://minecraft.wiki/w/Advancement) | In-Game Description | Parent | Actual Requirements (if different) | Resource Location |
+| ---- | --------------------------------------------------- | ------------------- | ------ | ---------------------------------- | ----------------- |
+| <img src="https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/images/mod/3d/block/distiller.png" width="32" /> | Time to... Distill | Make a distilery | Psychedelicraft | | psychedelicraft:make_distillery |
