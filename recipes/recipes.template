@@ -160,6 +160,16 @@ recipe "shot_glass" "crafting"
 
     input "glass" "middle center"
 
+recipe "bottle" "crafting"
+    image "recipe_grid/crafting" "100%"
+    result "bottle"
+
+    input "glass" "top center"
+    input "glass" "middle left"
+
+    input "glass" "middle right"
+    inputRow "glass" bottom
+
 for color in "${dye_colors[@]}"; do
     recipe "${color}_bottle" "crafting"
         image "recipe_grid/crafting" "100%"
