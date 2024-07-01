@@ -66,8 +66,8 @@ There are several items that can be dried using the drying table. To start dryin
 
 | Input                                                 |    | Output                    |
 | ----------------------------------------------------- | -- | ------------------------- |
-| [Red Mushroom](https://minecraft.wiki/w/Mushroom)     | -> | [[Red Magic Mushrooms]] |
-| [Brown Mushroom](https://minecraft.wiki/w/Mushroom)   | -> | [[Brown Magic Mushrooms]] |
+| [Red Mushroom](https://minecraft.wiki/w/Mushroom)     | -> | [Red Magic Mushrooms](./Magic-Mushrooms#red) |
+| [Brown Mushroom](https://minecraft.wiki/w/Mushroom)   | -> | [Brown Magic Mushrooms](./Magic-Mushrooms#brown) |
 | [Cannabis Leaf](./Cannabis#Leaves)                    | -> | [Dried Cannabis Leaf](./Cannabis#Dried-Leaves) |
 | [Cannabis Bud](./Cannabis#Buds)                       | -> | [Dried Cannabis Bud](./Cannabis#Dried-Buds) |
 | [Tobacco](./Tobacco#Leaves)                           | -> | [Dried Tobacco](./Tobacco#Dried-Leaves) |
@@ -75,4 +75,10 @@ There are several items that can be dried using the drying table. To start dryin
 | [Coca Leaf](./Coca#Leaves)                            | -> | [Dried Coca Leaf](./Coca#Dried-Leaves) |
 | [Belladonna Leaf](./Belladonna#Leaves)                | -> | [Dried Belladonna Leaf](./Belladonna#Dried-Leaves) |
 | [Jimsonweed Leaf](./Jimsonweed#Leaves)                | -> | [Dried Jimsonweed Leaf](./Jimsonweed#Dried-Leaves) |
+
+# Advancements
+
+| Icon | [Advancement](https://minecraft.wiki/w/Advancement) | In-Game Description | Parent | Actual Requirements (if different) | Resource Location |
+| ---- | --------------------------------------------------- | ------------------- | ------ | ---------------------------------- | ----------------- |
+| <img src="https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/images/mod/3d/block/drying_table.png" width="32" /> | Get dryin' | Make a drying table | Psychedelicraft | | psychedelicraft:make_drying_table |
 
