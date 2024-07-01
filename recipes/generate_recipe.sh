@@ -89,6 +89,18 @@ build() {
         ingredient "$1";
         echo "<use href=\"#$1\" class=\"result\" />" >> "$_output";
     }
+# shellcheck disable=SC2329
+    inputGrid() {
+        inputRow "$1" top
+        inputRow "$1" middle
+        inputRow "$1" bottom
+    }
+# shellcheck disable=SC2329
+    inputRow() {
+        input "$1" "$2 left"
+        input "$1" "$2 center"
+        input "$1" "$2 right"
+    }
 
 # shellcheck disable=SC1090
     . "$_input";
