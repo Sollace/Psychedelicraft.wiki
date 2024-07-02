@@ -42,7 +42,7 @@ Crafting using the drying table requires you to place it somewhere that is very 
 
 You also want to use it during the day, whilst the sun is at its highest point. The biome in which its placed may also have an effect on how quickly it's able to dry ingredients. 
 
-> ![TIP]
+> [!TIP]
 > The sun in the top right of the GUI indicates how much sun the drying table currently has. If the meter isn't full, try moving the table somewhere else or remove blocks above and around it.
 
 ## Redstone Interactions
