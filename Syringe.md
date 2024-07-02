@@ -42,4 +42,4 @@ To inject fluid using the syringe, fill it with a fluid from a [[Bottle]] or [[c
 
 ## Combat
 
-Syringes can be used on other players in combat by left-clicking them.
+Syringes can be used offensively in combat by left-clicking mobs with the syringe in the main or off-hand. When hitting players the syringe will [inject](#injecting-fluids) its contents and deal a small damage bonus for being sharp.
