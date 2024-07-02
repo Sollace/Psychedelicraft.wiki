@@ -1,6 +1,6 @@
 <table align="right">
 <tr><td colspan="2">
-<img src="https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/images/mod/512/item/cigarette.png" height="300px" title="Pipe" />
+<img src="https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/images/mod/512/item/cigarette.png" height="300px" title="Cigarette" />
 </td></tr>
 <tr><td colspan="2">
 
@@ -25,7 +25,7 @@
 <tr><td>Category</td><td>Smokeable</td></tr>
 </table>
 
-Smoking is a mechanic added by Psychedelicraft that allows the player to consume substances by inhaling it. There are several methods available to do this that can be used to obtain different effects of varying form and intensity.
+Smoking is a mechanic added by Psychedelicraft that allows the player to consume substances by inhaling it. There are several substances available that can be smoked, each of which produces their own variant of a cigarette or join when rolled.
 
 <br clear="right" />
 
@@ -35,7 +35,9 @@ Smoking is a mechanic added by Psychedelicraft that allows the player to consume
 
 | Ingredients | [Crafting](https://minecraft.wiki/w/Crafting) Recipe |
 | ----------- | --------------- |
-| [Dried Tobacco](Tobacco#dried-leaves) + [Paper](https://minecraft.wiki/w/Paper) | ![barrel](https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/recipes/crafting/cigarette.svg) |
+| [Dried Tobacco](Tobacco#dried-leaves) + [Paper](https://minecraft.wiki/w/Paper) | ![barrel](https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/recipes/crafting/cigarette.svg "Crafting Cigarette") |
+| [Dried Cannabis Buds](Cannabis#dried-buds) + [Paper](https://minecraft.wiki/w/Paper) | ![barrel](https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/recipes/crafting/joint.svg "Crafting Joint") |
+| [Dried Peyote](Peyote) + [Paper](https://minecraft.wiki/w/Paper) | ![barrel](https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/recipes/crafting/peyote_joint.svg) |
 
 # Usage
 
@@ -47,4 +49,3 @@ To smoke a cigarette, press and hold use while it is selected in the hotbar. Smo
 
 Cigarettes can be burned inside of a [furnace](https://minecraft.wiki/w/Furnace). Doing so will cause the [[Tobacco]] effect to be applied to all players in the immediate area in a similar way as if they had consumed the item directly.
 
-# Cigarette
