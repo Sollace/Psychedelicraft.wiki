@@ -34,7 +34,7 @@
 
 </td></tr><tr><td>"Plants"</td><td>
 
-[[Cannabis|Plants#cannabis]] (
+[[Cannabis]] (
 ![](https://github.com/Sollace/Psychedelicraft/blob/1.20.4/src/main/resources/assets/psychedelicraft/textures/item/cannabis_seeds.png) [[Seeds|Cannabis#seeds]]
 \| ![](https://github.com/Sollace/Psychedelicraft/blob/1.20.4/src/main/resources/assets/psychedelicraft/textures/item/cannabis_leaf.png) [[Leaves|Cannabis#leaves]]
 \+ ![](https://github.com/Sollace/Psychedelicraft/blob/1.20.4/src/main/resources/assets/psychedelicraft/textures/item/dried_cannabis_leaf.png) [[Dried|Cannabis#dried-leaves]]
@@ -44,14 +44,14 @@
 
 <tr><td></td><td>
 
-[[Hop|Plants#hop]] (
+[[Hops]] (
 ![](https://github.com/Sollace/Psychedelicraft/blob/1.20.4/src/main/resources/assets/psychedelicraft/textures/item/hop_seeds.png) [[Seeds|Hop#seeds]]
 \| ![](https://github.com/Sollace/Psychedelicraft/blob/1.20.4/src/main/resources/assets/psychedelicraft/textures/item/hop_cones.png) [[Cones|Hop#cones]]
 )
 
 <tr><td></td><td>
 
-[[Tobacco|Plants#tobacco]] (
+[[Tobacco]] (
 ![](https://github.com/Sollace/Psychedelicraft/blob/1.20.4/src/main/resources/assets/psychedelicraft/textures/item/tobacco_seeds.png) [[Seeds|Tobacco#seeds]]
 \| ![](https://github.com/Sollace/Psychedelicraft/blob/1.20.4/src/main/resources/assets/psychedelicraft/textures/item/tobacco.png) [[Leaves|Tobacco#leaves]]
 \+ ![](https://github.com/Sollace/Psychedelicraft/blob/1.20.4/src/main/resources/assets/psychedelicraft/textures/item/dried_tobacco.png) [[Dried|Tobacco#dried-leaves]]
@@ -59,7 +59,7 @@
 
 <tr><td></td><td>
 
-[[Coca|Plants#coca]] (
+[[Coca]] (
 ![](https://github.com/Sollace/Psychedelicraft/blob/1.20.4/src/main/resources/assets/psychedelicraft/textures/item/coca_seeds.png) [[Seeds|Coca#seeds]]
 \| ![](https://github.com/Sollace/Psychedelicraft/blob/1.20.4/src/main/resources/assets/psychedelicraft/textures/item/coca_leaves.png) [[Leaves|Coca#leaves]]
 \+ ![](https://github.com/Sollace/Psychedelicraft/blob/1.20.4/src/main/resources/assets/psychedelicraft/textures/item/dried_coca_leaves.png) [[Dried|Coca#dried-leaves]]
@@ -68,13 +68,13 @@
 
 <tr><td></td><td>
 
-[[Juniper|Plants#juniper]] (
+[[Juniper]] (
 ![](https://github.com/Sollace/Psychedelicraft/blob/1.20.4/src/main/resources/assets/psychedelicraft/textures/item/juniper_berries.png) [[Berries|Juniper#berries]]
 )
 
 <tr><td></td><td>
 
-[[Jimsonweed|Plants#nightshade]] (
+[[Jimsonweed|Nightshade]] (
 ![](https://github.com/Sollace/Psychedelicraft/blob/1.20.4/src/main/resources/assets/psychedelicraft/textures/item/jimsonweed_seeds.png) [[Seeds|Jimsonweed#seeds]]
 \| ![](https://github.com/Sollace/Psychedelicraft/blob/1.20.4/src/main/resources/assets/psychedelicraft/textures/item/jimsonweed_seed_pod.png) [[Seed Pod|Jimsonweed#seed-pod]]
 \| ![](https://github.com/Sollace/Psychedelicraft/blob/1.20.4/src/main/resources/assets/psychedelicraft/textures/item/jimsonweed_leaf.png) [[Leaves|Jimsonweed#leaves]]
@@ -83,7 +83,7 @@
 
 <tr><td></td><td>
 
-[[Belladonna|Plants#nightshade]] (
+[[Belladonna|Nightshade]] (
 ![](https://github.com/Sollace/Psychedelicraft/blob/1.20.4/src/main/resources/assets/psychedelicraft/textures/item/belladonna_seeds.png) [[Seeds|Belladonna#seeds]]
 \| ![](https://github.com/Sollace/Psychedelicraft/blob/1.20.4/src/main/resources/assets/psychedelicraft/textures/item/belladonna_leaf.png) [[Leaves|Belladonna#leaves]]
 \+ ![](https://github.com/Sollace/Psychedelicraft/blob/1.20.4/src/main/resources/assets/psychedelicraft/textures/item/dried_belladonna_leaf.png) [[Dried|Belladonna#dried-leaves]]
@@ -92,21 +92,21 @@
 
 <tr><td></td><td>
 
-[[Tomato|Plants#nightshade]] (
+[[Tomato|Nightshade]] (
 ![](https://github.com/Sollace/Psychedelicraft/blob/1.20.4/src/main/resources/assets/psychedelicraft/textures/item/tomato_seeds.png) [[Seeds|Tomato#seeds]]
 \| ![](https://github.com/Sollace/Psychedelicraft/blob/1.20.4/src/main/resources/assets/psychedelicraft/textures/item/tomato.png) [[Fruit|Tomato]]
 )
 
 <tr><td></td><td>
 
-[[Coffea|Plants#cofea]] (
+[[Coffea]] (
 ![](https://github.com/Sollace/Psychedelicraft/blob/1.20.4/src/main/resources/assets/psychedelicraft/textures/item/coffea_cherries.png) [[Cherries|Coffea#cherries]]
 \| ![](https://github.com/Sollace/Psychedelicraft/blob/1.20.4/src/main/resources/assets/psychedelicraft/textures/item/coffee_beans.png) [[Cofee Beans|Coffea#coffee-beans]]
 )
 
 <tr><td></td><td>
 
-[[Peyote|Plants#peyote]] (
+[[Peyote]] (
 ![](https://github.com/Sollace/Psychedelicraft/blob/1.20.4/src/main/resources/assets/psychedelicraft/textures/item/peyote.png) [[Peyote]]
 \+ ![](https://github.com/Sollace/Psychedelicraft/blob/1.20.4/src/main/resources/assets/psychedelicraft/textures/item/dried_peyote.png) [[Dried|Peyote#drying]]
 )
