@@ -212,6 +212,14 @@ recipe "joint" "crafting"
     input "dried_cannabis_buds" "middle center"
     input "paper" "bottom center"
 
+recipe "peyote_joint" "crafting"
+    image "recipe_grid/crafting" "100%"
+    result "peyote_joint"
+
+    input "paper" "top center"
+    input "dried_peyote" "middle center"
+    input "paper" "bottom center"
+
 recipe "smoking_pipe" "crafting"
     image "recipe_grid/crafting" "100%"
     result "smoking_pipe"
