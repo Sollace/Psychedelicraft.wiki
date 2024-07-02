@@ -1,5 +1,9 @@
 <table align="right">
 <tr><td colspan="2"><img src="https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/images/mod/3d/block/drying_table.png" height="300px" /></td></tr>
+<tr><td colspan="2">
+<img src="https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/images/mod/3d/block/drying_table.png" height="30px" title="Wooden Drying Table" />
+<img src="https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/images/mod/3d/block/iron_drying_table.png" height="30px" title="Iron Drying Table" />
+</td></tr>
 <tr><td>ID</td><td>psychedelicraft:drying_table</td></tr>
 <tr><td>Type</td><td>
 
