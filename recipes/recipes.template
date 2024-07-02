@@ -169,13 +169,20 @@ recipe "syringe" "crafting"
 
 recipe "bottle" "crafting"
     image "recipe_grid/crafting" "100%"
-    result "bottle"
+    result "white_bottle"
 
     input "glass" "top center"
     input "glass" "middle left"
 
     input "glass" "middle right"
     inputRow "glass" bottom
+
+recipe "molotov_cocktail" "crafting"
+    image "recipe_grid/crafting" "100%"
+    result "white_molotov_cocktail"
+
+    input "white_wool" "middle center"
+    input "white_bottle" "bottom right"
 
 for color in "${dye_colors[@]}"; do
     recipe "${color}_bottle" "crafting"
