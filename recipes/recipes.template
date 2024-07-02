@@ -195,3 +195,20 @@ for color in "${dye_colors[@]}"; do
         input "${color}_stained_glass" "middle right"
         inputRow "${color}_stained_glass" bottom;
 done
+
+recipe "cigarette" "crafting"
+    image "recipe_grid/crafting" "100%"
+    result "cigarette"
+
+    input "paper" "top center"
+    input "dried_tobacco" "middle center"
+    input "paper" "bottom center"
+
+recipe "smoking_pipe" "crafting"
+    image "recipe_grid/crafting" "100%"
+    result "smoking_pipe"
+
+    input "oak_planks" "bottom left"
+    input "stick" "middle center"
+    input "stick" "bottom center"
+    input "iron_ingot" "top right"
