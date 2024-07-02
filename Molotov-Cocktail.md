@@ -1,5 +1,5 @@
 <table align="right">
-<tr><td colspan="2"><img src="https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/images/mod/512/item/bottle.png" height="300px" /></td></tr>
+<tr><td colspan="2"><img src="https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/images/mod/512/item/molotov_cocktail.png" height="300px" /></td></tr>
 <tr><td>ID</td><td>psychedelicraft:molotov_cocktail</td></tr>
 <tr><td>
 
