@@ -46,25 +46,8 @@ Peyotes on their own are not edible, so they have to be first placed in the dryi
 
 ## Smoking
 
+Dried Peyote can be rolled into a [[Joint]] for quick and easy [[smoking|Cigarette]].
+
 | Ingredients | [Crafting](https://minecraft.wiki/w/Crafting) Recipe |
 | ----------- | --------------- |
-| Dried Peyote + [Paper](https://minecraft.wiki/w/Paper) | ![barrel](https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/recipes/crafting/peyote_joint.svg) |
-
-<table align="right">
-<tr><td colspan="2">
-<img src="https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/images/mod/512/item/peyote_joint.png" height="300px" title="Pipe" />
-</td></tr>
-<tr><td>ID</td><td>psychedelicraft:peyote_joint</td></tr>
-<tr><td>
-
-[Renewable](https://minecraft.wiki/w/Renewable_resource)
-
-</td><td>Yes</td></tr>
-<tr><td>Stackable</td><td>No (1)</td></tr>
-<tr><td>Type</td><td>
-
-[Item](https://minecraft.wiki/w/Item)
-
-</td></tr>
-<tr><td>Category</td><td>Smokeable</td></tr>
-</table>
+| Dried Peyote + [Paper](https://minecraft.wiki/w/Paper) | ![barrel](https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/recipes/crafting/peyote_joint.svg "Crafting Peyote Joint") |
