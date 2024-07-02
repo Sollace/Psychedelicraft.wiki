@@ -10,6 +10,10 @@
  - [[Shot Glass]]
  - [[Bottle]]
  - [[Syringe]]
+## Smoking
+ - [[Smoking Pipe]]
+ - [[Cigarette]]
+ - [[Joint]]
 # Plants
  - [[Cannabis]]
  - [[Hops]]
