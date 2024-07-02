@@ -35,6 +35,9 @@ The molotov cocktail is an incendiary weapon created from a [[bottle]] (filled w
 
 To craft a molotov cocktail, start with a filled bottle of any type containing [[alcohol]]. To make stronger explosions and longer flying [projectiles](https://minecraft.wiki/w/Projectile), it's recommended to use fluids that are either more distilled or more fermented, such as aged [[Wine]], or [[Beer]].
 
+> [!NOTE]
+> The appearance of your molotov cocktail can be customised by using a differently-coloured bottle. This won't change anything about how it functions, but it will look different on your hotbar. Useful for telling them apart.
+
 | Ingredients | [Crafting](https://minecraft.wiki/w/Crafting) Recipe |
 | ----------- | --------------- |
 | Any [Wool Block](https://minecraft.wiki/w/Wool) + Corresponding colour of [[Bottle]] | ![barrel](https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/recipes/crafting/molotov_cocktail.svg) |
