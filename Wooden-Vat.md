@@ -68,8 +68,13 @@ Once the vat is prepared, you can begin creating the wort by sneak right-clickin
 
 Fermentation is the first step of the alcohol production process and comes immediately after producing a wort/juice. It is the fermentation that converts the sugars in the wort into alcohol and is typically required before moving on to either the [[distillation|Distiller#distillation]] or [[maturation|Barrel#maturation]] processes.
 
-
 Every beverage starts off as a wort and any wort left in a vat will slowly ferment over time. During the process, depending on the type of fluid you may get some type of wash. Some fluids will produce a half-wash or a wash depending on the amount of time spent fermenting, whilst others may skip either of these stages and produce beer or eventually turn into [[vinegar]].
+
+## Acetification
+
+If you let your alcohol ferment in the open for too long, after it has formed a wash, it will begin to acetify. This turns the alcohol into a generally undesirable vinegar.
+
+## Table Summary
 
 | Type of Fluid | Unfermented        | Fermented 1x | Fermented 2x | Fermented >2x |
 | ------------- | ------------------ | ------------ | ------------ | ------------- |
