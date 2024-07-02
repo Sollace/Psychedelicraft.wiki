@@ -204,6 +204,14 @@ recipe "cigarette" "crafting"
     input "dried_tobacco" "middle center"
     input "paper" "bottom center"
 
+recipe "joint" "crafting"
+    image "recipe_grid/crafting" "100%"
+    result "joint"
+
+    input "paper" "top center"
+    input "dried_cannabis_buds" "middle center"
+    input "paper" "bottom center"
+
 recipe "smoking_pipe" "crafting"
     image "recipe_grid/crafting" "100%"
     result "smoking_pipe"
