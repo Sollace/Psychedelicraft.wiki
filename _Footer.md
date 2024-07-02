@@ -25,11 +25,11 @@
 
 </td></tr><tr><td>Consumables</td><td>
 
-![](https://github.com/Sollace/Psychedelicraft/blob/1.20.4/src/main/resources/assets/psychedelicraft/textures/item/cigarette.png) [[Cigarette|Consumables#cigarette]]
+![](https://github.com/Sollace/Psychedelicraft/blob/1.20.4/src/main/resources/assets/psychedelicraft/textures/item/cigarette.png) [[Cigarette]]
 \| ![](https://github.com/Sollace/Psychedelicraft/blob/1.20.4/src/main/resources/assets/psychedelicraft/textures/item/cigar.png) [[Cigar|Consumables#cigar]]
-\| ![](https://github.com/Sollace/Psychedelicraft/blob/1.20.4/src/main/resources/assets/psychedelicraft/textures/item/joint.png) [[Joint|Consumables#joint]]
-\| ![](https://github.com/Sollace/Psychedelicraft/blob/1.20.4/src/main/resources/assets/psychedelicraft/textures/item/peyote_joint.png) [[Peyote Joint|Consumables#peyote-joint]]
-\| ![](https://github.com/Sollace/Psychedelicraft/blob/1.20.4/src/main/resources/assets/psychedelicraft/textures/item/smoking_pipe.png) [[Pipe|Consumables#pipe]]
+\| ![](https://github.com/Sollace/Psychedelicraft/blob/1.20.4/src/main/resources/assets/psychedelicraft/textures/item/joint.png) [[Joint]]
+\| ![](https://github.com/Sollace/Psychedelicraft/blob/1.20.4/src/main/resources/assets/psychedelicraft/textures/item/peyote_joint.png) [[Peyote Joint]]
+\| ![](https://github.com/Sollace/Psychedelicraft/blob/1.20.4/src/main/resources/assets/psychedelicraft/textures/item/smoking_pipe.png) [[Smoking Pipe]]
 \| ![](https://github.com/Sollace/Psychedelicraft/blob/1.20.4/src/main/resources/assets/psychedelicraft/textures/item/bong.png) [[Bong|Consumables#bong]]
 
 </td></tr><tr><td>"Plants"</td><td>
