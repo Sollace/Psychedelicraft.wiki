@@ -19,8 +19,6 @@ psychedelicraft:iron_drying_table</td></tr>
 
 The Drying Table is a workstation block that can be used for converting drugs from their natural form into a dried, edible state, sometimes necessary for consumption or smoking. It serves as the profession workstation for the [[Drug Dealer|Villager-Professions#Drug-Dealer]].
 
-It comes in two types: wooden (this), and [[iron|Iron-Drying-Table]].
-
 <br clear="right" />
 
 # Obtaining
