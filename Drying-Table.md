@@ -40,6 +40,7 @@ Barrels can be crafted by combining sticks and an iron ingot with three wooden p
 | Ingredients | [Crafting](https://minecraft.wiki/w/Crafting) Recipe |
 | ----------- | --------------- |
 | [Overworld Planks](https://minecraft.wiki/w/Overworld_Planks) + [Redstone](https://minecraft.wiki/w/Redstone) | ![barrel](https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/recipes/crafting/drying_table.svg) |
+| [Overworld Planks](https://minecraft.wiki/w/Overworld_Planks) + [Redstone](https://minecraft.wiki/w/Redstone) + [Iron Ingot](https://minecraft.wiki/w/Iron_ingot) | ![barrel](https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/recipes/crafting/iron_drying_table.svg) |
 
 # Usage
 
