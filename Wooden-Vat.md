@@ -37,18 +37,15 @@ Begin by placing the wooden vat down on a flat surface. It requires at minimum a
 
 ## Wort / Juice Production
 
-### Preparation
-
 To create a wort or juice, the vat first has to be filled with water. To fill the vat with water, interact (right-click) it with a bucket to deposit water into it directly, or with an empty hand to open the vat and fill it using the GUI. Any amount of water works, however for the maximum return you're recommended to make sure the vat is completely full.  
 
-### Adding Ingredients
+## Adding Ingredients
 Once the vat is prepared, you can begin creating the wort by sneak right-clicking the vat with the ingredients to use. Once the numberof added ingredients reaches the desired amount (commonly 8), the vat will react and after a few seconds the water will convert into the wart corresponding to the items inserted into it.
 
-Note if you add the wrong ingredients, or mess up the recipe, conversion will fail and result in a "bad batch", or [[Slurry]] instead.
+> [!NOTE]
+> If you add the wrong ingredients, or mess up the recipe, conversion will fail and result in a "bad batch", or [[Slurry]] instead.
 
-
-
-#### Recipes
+## Recipes
 
 | Input (Item Id / Item Tag) | Amount |   | Output      |
 | -------------------------- | ------ | - | ----------- |
@@ -67,10 +64,30 @@ Note if you add the wrong ingredients, or mess up the recipe, conversion will fa
 | minecraft:wheat<br />psychedelicraft:hop_cones | 5<br />2 | -> |Bitter Wheat Wort |
 | minecraft:wheat | 7 | -> | Wheat Wort |
 
-# Fermentation
+## Fermentation
 
-Worts placed in a vat will begin to ferment over time.  
+Fermentation is the first step of the alcohol production process and comes immediately after producing a wort/juice. It is the fermentation that converts the sugars in the wort into alcohol and is typically required before moving on to either the [[distillation|Distiller#distillation]] or [[maturation|Barrel#maturation]] processes.
 
+
+Every beverage starts off as a wort and any wort left in a vat will slowly ferment over time. During the process, depending on the type of fluid you may get some type of wash. Some fluids will produce a half-wash or a wash depending on the amount of time spent fermenting, whilst others may skip either of these stages and produce beer or eventually turn into [[vinegar]].
+
+| Type of Fluid | Unfermented        | Fermented 1x | Fermented 2x | Fermented >2x |
+| ------------- | ------------------ | ------------ | ------------ | ------------- |
+| Wheat Hops    | Bitter Wheat Wort  | Bitter Wheat Half Wash | Green Wheat Hops Beer | Beer Vinegar |
+| Wheat         | Wheat Wort         | Wheat Half Wash | Wheat Wash | Beer Vinegar |
+| Potato        | Potato Wort        | Potato Half Wash | Potato Beer | Potato Vinegar |
+| Tomato        | Tomato Juice       | Tomato half Wash | Tomato Beer | Ketchup |
+| Grapes        | Grape Juice        | Grape Half Wash  | Grape Wash | Grape Vinegar |
+| Rice          | Rice Wort          | Rice half Wash | Young Rice Wine | Rice Vinegar |
+| Juniper       | Juniper Wort       | Juniper Half Wash | Young Juniper Wash | Juniper Vinegar |
+| Honey         | Honey Wort         | Honey Half Wash | Honey Mead | Honey Vinegar |
+| Sugar Cane    | Sugar Cane Wort    | Sugar Cane Half Wash | Young Basi | Sugar Cane Vinegar |
+| Corn          | Corn Wort          | Corn Half Wash | Green Corn Beer | Corn Vinegar |
+| Apple         | Sweet Apple Cider  | Half Sweet Apple Cider | Apple Cider | Apple Vinegar |
+| Pineapple     | Pineapple Juice    | Pineapple Half Wash | Pineapple Wine | Pineapple Vinegar |
+| Banana        | Banana Juice       | Banana Half Wash | Banana Beer | Banana Vinegar |
+| Milk          | Milk Wort          | Milk Half Wash | Blaand | Milk Vinegar |
+| Agave         | Agave Juice        | Agave Half Wash | Agave Wash | Agave Vinegar |
 
 # Advancements
 
