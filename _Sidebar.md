@@ -1,6 +1,6 @@
 ## [[Home]]
 ## Tutorials
- - [[Wort preparation and fermentation|Wooden-Vat#wort--juice-production]]
+ - [[Fermentation|Wooden-Vat#wort--juice-production]]
  - [[Distillaiton|Distiller#distillation]]
  - [[Maturation|Barrel#maturation]]
 ## [[Items]]
