@@ -1,0 +1,42 @@
+<table align="right">
+<tr><td colspan="2">
+<img src="https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/images/mod/512/item/cigarette.png" height="300px" title="Pipe" />
+</td></tr>
+<tr><td>ID</td><td>psychedelicraft:cigarette</td></tr>
+<tr><td>
+
+[Renewable](https://minecraft.wiki/w/Renewable_resource)
+
+</td><td>Yes</td></tr>
+<tr><td>Stackable</td><td>No (1)</td></tr>
+<tr><td>Type</td><td>
+
+[Item](https://minecraft.wiki/w/Item)
+
+</td></tr>
+<tr><td>Category</td><td>Smokeable</td></tr>
+</table>
+
+Smoking is a mechanic added by Psychedelicraft that allows the player to consume substances by inhaling it. There are several methods available to do this that can be used to obtain different effects of varying form and intensity.
+
+<br clear="right" />
+
+# Obtaining
+
+## Crafting
+
+| Ingredients | [Crafting](https://minecraft.wiki/w/Crafting) Recipe |
+| ----------- | --------------- |
+| [Dried Tobacco](Tobacco#dried-leaves) + [Paper](https://minecraft.wiki/w/Paper) | ![barrel](https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/recipes/crafting/cigarette.svg) |
+
+# Usage
+
+## Smoking
+
+To smoke a cigarette, press and hold use while it is selected in the hotbar. Smoking one adds a maximum of 0.1 to the player's tobacco for 7 seconds to a maximum of 0.7 immediately after consuming.
+
+## Smelting Ingredient
+
+Cigarettes can be burned inside of a [furnace](https://minecraft.wiki/w/Furnace). Doing so will cause the [[Tobacco]] effect to be applied to all players in the immediate area in a similar way as if they had consumed the item directly.
+
+# Cigarette
