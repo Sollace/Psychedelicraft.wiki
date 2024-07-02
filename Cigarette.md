@@ -37,7 +37,7 @@ Smoking is a mechanic added by Psychedelicraft that allows the player to consume
 | ----------- | --------------- |
 | [Dried Tobacco](Tobacco#dried-leaves) + [Paper](https://minecraft.wiki/w/Paper) | ![barrel](https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/recipes/crafting/cigarette.svg "Crafting Cigarette") |
 | [Dried Cannabis Buds](Cannabis#dried-buds) + [Paper](https://minecraft.wiki/w/Paper) | ![barrel](https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/recipes/crafting/joint.svg "Crafting Joint") |
-| [Dried Peyote](Peyote) + [Paper](https://minecraft.wiki/w/Paper) | ![barrel](https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/recipes/crafting/peyote_joint.svg) |
+| [Dried Peyote](Peyote) + [Paper](https://minecraft.wiki/w/Paper) | ![barrel](https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/recipes/crafting/peyote_joint.svg "Crafting Peyote Joint") |
 
 # Usage
 
