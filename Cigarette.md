@@ -23,6 +23,7 @@
 
 </td></tr>
 <tr><td>Category</td><td>Smokeable</td></tr>
+<tr><td>Effect</td><td>psychedelicraft:tobacco</td></tr>
 </table>
 
 Smoking is a mechanic added by Psychedelicraft that allows the player to consume substances by inhaling it. There are several substances available that can be smoked, each of which produces their own variant of a cigarette or join when rolled.
