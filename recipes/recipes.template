@@ -77,6 +77,17 @@ recipe "drying_table" "crafting"
     input "oak_planks" "middle center"
     input "redstone" "bottom center"
 
+recipe "iron_drying_table" "crafting"
+    image "recipe_grid/crafting" "100%"
+    result "iron_drying_table"
+
+    input "oak_planks" "middle left"
+    input "iron_ingot" "middle center"
+    input "oak_planks" "middle right"
+    input "iron_ingot" "bottom left"
+    input "iron_ingot" "bottom right"
+    input "redstone" "bottom center"
+
 recipe "wooden_vat" "crafting"
     image "recipe_grid/crafting" "100%"
     result "wooden_vat"
