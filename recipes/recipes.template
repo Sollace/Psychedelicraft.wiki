@@ -160,6 +160,13 @@ recipe "shot_glass" "crafting"
 
     input "glass" "middle center"
 
+recipe "syringe" "crafting"
+    image "recipe_grid/crafting" "100%"
+    result "syringe"
+
+    input "glass" "middle center"
+    input "iron_ingot" "bottom center"
+
 recipe "bottle" "crafting"
     image "recipe_grid/crafting" "100%"
     result "bottle"
