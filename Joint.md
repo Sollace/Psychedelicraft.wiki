@@ -33,6 +33,11 @@ psychedelicraft:peyote_joint
 
 </td></tr>
 <tr><td>Category</td><td>Smokeable</td></tr>
+<tr><td>Effect</td><td>
+psychedelicraft:cannabis
+
+psychedelicraft:peyote
+</td></tr>
 </table>
 
 Joints are similar to [[Cigarettes|Cigarette]] but with differing contents and a longer lifespan. Where a cigarette may only last for one short puff, the joint is suitable for a couple, though still not as good as a [[Cigar]] or [[Smoking Pipe]].
