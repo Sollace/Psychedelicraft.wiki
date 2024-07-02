@@ -17,7 +17,7 @@
 [Item](https://minecraft.wiki/w/Item)
 
 </td></tr>
-<tr><td>Category</td><td>Receptical</td></tr>
+<tr><td>Category</td><td>Combat</td></tr>
 <tr><td>Capacity</td><td>
 
 2000ml (2 [buckets](https://minecraft.wiki/w/Bucket))
