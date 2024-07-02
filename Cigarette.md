@@ -7,7 +7,7 @@
 [<img src="https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/images/mod/512/item/smoking_pipe.png" height="30px" title="Smoking Pipe" />](Smoking-Pipe)
 [<img src="https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/images/mod/512/item/cigar.png" height="30px" title="Cigar" />](Cigar)
 [<img src="https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/images/mod/512/item/joint.png" height="30px" title="Joint" />](Joint)
-[<img src="https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/images/mod/512/item/peyote_joint.png" height="30px" title="Peyote Joint" />](Peyote#Smoking)
+[<img src="https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/images/mod/512/item/peyote_joint.png" height="30px" title="Peyote Joint" />](Joint)
 
 </td></tr>
 <tr><td>ID</td><td>psychedelicraft:cigarette</td></tr>
