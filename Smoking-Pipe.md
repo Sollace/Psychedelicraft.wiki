@@ -36,11 +36,11 @@ It is an essential accessory for any gentleman or aspiring investigator who want
 
 ## Crafting
 
-A Pipe can be crafted early in the game using wood and sticks and a single iron ingot. Smoking with the pipe will require additional fuel however. 
+A Pipe can be crafted early in the game using wood and sticks and a single iron ingot.
 
 | Ingredients | [Crafting](https://minecraft.wiki/w/Crafting) Recipe |
 | ----------- | --------------- |
-| [Dried Tobacco](Tobacco#dried-leaves) + [Paper](https://minecraft.wiki/w/Paper) | ![barrel](https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/recipes/crafting/cigarette.svg) |
+| Any [Overworld Planks](https://minecraft.wiki/w/Overworld_Planks) + [Stick](https://minecraft.wiki/w/Stick) + [Iron Ingot](https://minecraft.wiki/w/Iron_Ingot) | ![barrel](https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/recipes/crafting/smoking_pipe.svg) |
 
 # Usage
 
