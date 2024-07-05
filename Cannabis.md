@@ -44,6 +44,12 @@ When a fully-grown cannabis block is harvested, it drops 1 cannabis seeds, and 1
 | Cannabis Leaves | ![dried_peyote](https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/recipes/crafting/dried_cannabis_leaf.svg) |
 | Cannabis Buds | ![dried_peyote](https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/recipes/crafting/dried_cannabis_buds.svg) |
 
+## Crafting Ingredient
+
+| Ingredients | [Crafting](https://minecraft.wiki/w/Crafting) Recipe |
+| ----------- | --------------- |
+| [Dried Cannabis Leaves](Cannabis#dried-leaves) + [Wheat](https://minecraft.wiki/w/Wheat) + [Cocoa Beans](https://minecraft.wiki/w/Cocoa_Beans) | [![barrel](https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/recipes/crafting/hash_muffin.svg)](Hash-Muffin) |
+
 ## Drinking
 
 ### Cannabis Tea
@@ -60,7 +66,7 @@ Dried Cannabis leaves and buds can be smoked using a [[Bong]] or by rolling it i
 
 | Ingredients | [Crafting](https://minecraft.wiki/w/Crafting) Recipe |
 | ----------- | --------------- |
-| [Dried Cannabis Buds](Cannabis#dried-buds) + [Paper](https://minecraft.wiki/w/Paper) | ![barrel](https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/recipes/crafting/joint.svg "Crafting Joint") |
+| [Dried Cannabis Buds](Cannabis#dried-buds) + [Paper](https://minecraft.wiki/w/Paper) | [![barrel](https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/recipes/crafting/joint.svg "Crafting Joint")](Joint) |
 
 # Effects
 
