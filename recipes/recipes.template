@@ -105,6 +105,16 @@ recipe "dried_peyote" "crafting"
     result "dried_peyote"
     inputGrid "peyote"
 
+recipe "dried_cannabis_leaf" "crafting"
+    image "recipe_grid/crafting" "100%"
+    result "dried_cannabis_leaf"
+    inputGrid "cannabis_leaf"
+
+recipe "dried_cannabis_buds" "crafting"
+    image "recipe_grid/crafting" "100%"
+    result "dried_cannabis_buds"
+    inputGrid "cannabis_buds"
+
 recipe "red_magic_mushrooms" "crafting"
     image "recipe_grid/crafting" "100%"
     result "red_magic_mushrooms"
@@ -132,6 +142,16 @@ for container in "${recepticals[@]}"; do
 
         input "dried_peyote" "top left"
         input "dried_peyote" "top center"
+        input $container "middle center"
+        input "water_bucket" "bottom center";
+
+
+    recipe "cannabis_tea_in_$container" "crafting"
+        image "recipe_grid/crafting" "100%"
+        result $container
+
+        input "cannabis_leaf" "top left"
+        input "cannabis_leaf" "top center"
         input $container "middle center"
         input "water_bucket" "bottom center";
 done
