@@ -195,8 +195,8 @@ recipe "syringe" "crafting"
     image "recipe_grid/crafting" "100%"
     result "syringe"
 
-    input "glass" "middle center"
-    input "iron_ingot" "bottom center"
+    input "iron_ingot" "middle center"
+    input "glass" "bottom center"
 
 recipe "bottle" "crafting"
     image "recipe_grid/crafting" "100%"
