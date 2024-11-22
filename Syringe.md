@@ -32,7 +32,7 @@ Chemicals will have greater and more immediate effects when inserted intravenous
 
 | Ingredients | [Crafting](https://minecraft.wiki/w/Crafting) Recipe |
 | ----------- | --------------- |
-| [Glass](https://minecraft.wiki/w/Glass) + [Iron Ingot](https://minecraft.wiki/w/Iron_Ingot) | ![barrel](https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/recipes/crafting/syringe.svg) |
+| [Glass](https://minecraft.wiki/w/Glass) + [Iron Ingot](https://minecraft.wiki/w/Iron_Ingot) | ![barrel](https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/recipes/crafting/syringe.svg?1) |
 
 # Usage
 
