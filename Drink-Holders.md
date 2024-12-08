@@ -37,4 +37,14 @@ To pour fluids using the crafting grid, start by placing the two drinks into you
 
 The crafting result will give you the item with the fluid in it.
 
+## Placing
 
+All recepticals provided by Psychedelicraft are able to be placed down within the world and has their own 3d representation of the item that you can position, orient, and stack to show off your dedication to destroying your liver (or just to show how much of a great time you had at that party last night).
+
+This function is purely decorative, however the items do retain all of their contents and will render fluid within them in the world, so it is an effective strategy to store any fluids you want around if you don't feel like storing them in the [[Bottle Rack]] or risking it changing when you use a bucket to pour it out on the ground.
+
+Do be gentle, though, as the items are easy to knock over! Mobs or players that walk through them without sneaking will cause all the items within the same square to pop off as normal dropped items.
+
+### Picking Up
+
+To pick up a placed drink, use right-click on the block with an empty hand whilst looking at the specific one you want to pick up and it will return to your inventory. 
