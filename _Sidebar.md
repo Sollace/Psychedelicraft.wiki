@@ -1,7 +1,7 @@
 ## [[Home]]
 ## Tutorials
  - [[Fermentation|Wooden-Vat#wort--juice-production]]
- - [[Distillaiton|Distiller#distillation]]
+ - [[Distillation|Distiller#distillation]]
  - [[Maturation|Barrel#maturation]]
  - [[Crafting Basics]]
 ## [[Items]]
