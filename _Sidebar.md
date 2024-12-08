@@ -3,7 +3,7 @@
  - [[Fermentation|Wooden-Vat#wort--juice-production]]
  - [[Distillation|Distiller#distillation]]
  - [[Maturation|Barrel#maturation]]
- - [[Crafting Basics]]
+ - [[Crafting Basics and FAQ]]
 ## [[Items]]
  - [[Wooden Mug]]
  - [[Stone Cup]]
