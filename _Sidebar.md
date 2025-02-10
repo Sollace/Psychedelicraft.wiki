@@ -5,6 +5,7 @@
  - [[Maturation|Barrel#maturation]]
  - [[Crafting Basics and FAQ]]
 ## [[Items]]
+- [[Obsidian Bottle]]
 
 ### [[Drink-Holders]]
    - [[Wooden Mug]]
