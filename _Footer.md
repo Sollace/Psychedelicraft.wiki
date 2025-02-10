@@ -132,8 +132,8 @@
 
 <tr><td>Misc</td><td>
 
-![](https://github.com/Sollace/Psychedelicraft/blob/1.20.4/src/main/resources/assets/psychedelicraft/textures/item/obsidian_bottle.png) [[Obsidian Bottle|Misc#obsidian-bottle]]
-\| ![](https://github.com/Sollace/Psychedelicraft/blob/1.20.4/src/main/resources/assets/psychedelicraft/textures/item/obsidian_dust.png) [[Obsidian Dust|Misc#obsidian-dust]]
+![](https://github.com/Sollace/Psychedelicraft/blob/1.20.4/src/main/resources/assets/psychedelicraft/textures/item/obsidian_bottle.png) [[Obsidian Bottle]]
+\| ![](https://github.com/Sollace/Psychedelicraft/blob/1.20.4/src/main/resources/assets/psychedelicraft/textures/item/obsidian_dust.png) [[Obsidian Dust]]
 \| ![](https://github.com/Sollace/Psychedelicraft/blob/1.20.4/src/main/resources/assets/psychedelicraft/textures/item/lsa_square.png) [[LSA Square|Misc#lsa-square]]
 \| ![](https://github.com/Sollace/Psychedelicraft/blob/1.20.4/src/main/resources/assets/psychedelicraft/textures/item/lsd_pill.png) [[LSD Pill|Misc#lsd-pill]]
 \| ![](https://github.com/Sollace/Psychedelicraft/blob/1.20.4/src/main/resources/assets/psychedelicraft/textures/item/paper_bag.png) [[Paper Bag]]
