@@ -27,6 +27,20 @@ For more details you can check each item's individual page below.
 </td></tr>
 </table>
 
+# Receptical types
+
+When crafting fluids in the crafting table, you have to use a container that suitable for that clas of fluid. Drugs go with things that are used to carry drugs, drinks go with things you drink out of, and coffee goes with cups.
+
+Alcoholic drinks have a matching receptical type, but since they are crafted using the vat, they do not have crafting table recipes.
+
+| Type | Items | Fluids Craftable With |
+| ----- | ------ | ------------|
+| Drinkable (Any temperature) | Shot glass, chalice, mug, bowl, or any large or small bottle | agave juice, cannabis tea, coca tea, peyote juice |
+| Drinkable (Hot drinks only) | cup | Coffee |
+| Drugs | syringe, small glass bottles | bath salts, caffiene, cocaine |
+| Drinkable (Alcoholic) | Shot glass, chalice, mug, bowl, any large or small bottle | |
+
+
 # General Functions
 
 ## Moving / Pouring Fluids
@@ -48,3 +62,9 @@ Do be gentle, though, as the items are easy to knock over! Mobs or players that 
 ### Picking Up
 
 To pick up a placed drink, use right-click on the block with an empty hand whilst looking at the specific one you want to pick up and it will return to your inventory. 
+
+
+## Mixing
+As of 1.8.0 (Beta 6) creating fluids in the crafting table no longer requires a bucket of water. Instead you should fill the syringe, cup, etc that you normally use with water.
+
+![image](https://github.com/user-attachments/assets/a08f1c25-d24c-4263-9da0-f993e74e4792)
