@@ -26,7 +26,7 @@
 
 Tomatoes are a member of the [[Nightshade]] family, however unlike other members they have no delirious effects. Their fruit is plump and delicious and is often consumed.
 
-Tomato plants can be found growing in [forest](https://minecraft.wiki/w/Forest) biomes (including any biomes in the [#minecraft:is_forest](https://minecraft.wiki/w/Tag#Biome_tags) biome tag. It has 4 growth stages with the final stage featuring a pinkish flower. 
+Tomato plants can be found growing in [forest](https://minecraft.wiki/w/Forest) biomes (including any biomes in the [#minecraft:is_forest](https://minecraft.wiki/w/Tag#Biome_tags) biome tag. It has 4 growth stages with the final stage featuring a pinkish flower. Like the [Sweet Berry Bush](https://minecraft.wiki/w/Sweet_Berries) the plants at their higher stages of growth will harm the player and other entities when moving through them.
 
 <br clear="right" />
 
@@ -48,6 +48,10 @@ Tomato plants can be harvested right-clicking (using) shears on them to farm the
 ## Farming
 
 Tomatoes can be farmed by hand or automatically using bonemeal which will simultaneously grow and harvest tomatoes (if it is already fully mature).
+
+### Seeds
+
+Tomato seeds are dropped when breaking the tomato plant, or can be crafted by placing a tomato in the crafting table. Tomato seeds can be planted on a [grass block](https://minecraft.wiki/w/Grass_Block) to grow a new plant.
 
 # Usage
 ## Eating
