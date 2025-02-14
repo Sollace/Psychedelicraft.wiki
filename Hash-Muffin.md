@@ -12,8 +12,7 @@
 [Restores](https://minecraft.wiki/w/Food)
 
 </td><td>
-4 (
-<img alt="hunger shank" src="https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/images/stats/hunger.png" title="2 hunger points" />
+2 (
 <img alt="hunger shank" src="https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/images/stats/hunger.png" title="2 hunger points" />
 )
 </td></tr>
@@ -43,7 +42,7 @@ Yes, it is the perfect combination.
 
 ## Eating
 
-To eat a hash muffin, press and hold use while it is selected in the hotbar. Eating one restores 4 (🍗🍗🍗) [hunger](https://minecraft.wiki/w/Hunger), 0.4 hunger [saturation](https://minecraft.wiki/w/Hunger#Mechanics), and adds a maximum of 0.7 to the player's cannabis after 60 ticks.
+To eat a hash muffin, press and hold use while it is selected in the hotbar. Eating one restores 2 (🍗) [hunger](https://minecraft.wiki/w/Hunger), 0.2 hunger [saturation](https://minecraft.wiki/w/Hunger#Mechanics), and adds a maximum of 0.7 to the player's cannabis after 60 ticks.
 
 ## Villagers
 
