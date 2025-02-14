@@ -12,7 +12,7 @@
 [Restores](https://minecraft.wiki/w/Food)
 
 </td><td>
-4 (
+1 (
 <img alt="hunger shank" src="https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/images/stats/hunger.png" title="2 hunger points" />
 )
 </td></tr>
