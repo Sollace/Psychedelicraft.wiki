@@ -5,7 +5,7 @@
 <img src="https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/images/mod/512/item/cannabis_seeds.png" height="30px" title="Seeds" />
 <img src="https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/images/mod/512/item/cannabis_leaf.png" height="30px" title="Leaf" />
 <img src="https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/images/mod/512/item/dried_cannabis_leaf.png" height="30px" title="Dried Leaf" />
-<img src="https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/images/mod/512/item/cannabis_buds.png" height="30px" title="Joint" />
+<img src="https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/images/mod/512/item/cannabis_buds.png" height="30px" title="Buds" />
 <img src="https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/images/mod/512/item/dried_cannabis_buds.png" height="30px" title="Dried Buds" />
 
 </td></tr>
