@@ -56,4 +56,9 @@ Tomato seeds are dropped when breaking the tomato plant, or can be crafted by pl
 # Usage
 ## Eating
 
-To eat a htomato, press and hold use while it is selected in the hotbar. Eating one restores 1 (🍗) [hunger](https://minecraft.wiki/w/Hunger), 1.9 hunger [saturation](https://minecraft.wiki/w/Hunger#Mechanics).
+To eat a tomato, press and hold use while it is selected in the hotbar. Eating one restores 1 (🍗) [hunger](https://minecraft.wiki/w/Hunger), 1.9 hunger [saturation](https://minecraft.wiki/w/Hunger#Mechanics).
+
+## Mashing
+
+Tomatoes can be combined with water in the [[Wooden Vat|Wooden-Vat]] to produce tomato juice, which can be fermented into both beer and ketchup.
+
