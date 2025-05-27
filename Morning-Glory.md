@@ -1,5 +1,5 @@
 <table align="right">
-<tr><td colspan="2"><img src="https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/images/mod/2d/block/morning_glory.png" height="300px" /></td></tr>
+<tr><td colspan="2"><img src="https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/images/mod/2d/block/morning_glory.png" width="300px" /></td></tr>
 <tr><td>ID</td><td>psychedelicraft:morning_glory</td></tr>
 <tr><td>
 
