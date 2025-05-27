@@ -74,7 +74,7 @@
 
 <tr><td></td><td>
 
-[[Jimsonweed|Nightshade]] (
+[[Jimsonweed]] (
 ![](https://github.com/Sollace/Psychedelicraft/blob/1.20.4/src/main/resources/assets/psychedelicraft/textures/item/jimsonweed_seeds.png) [[Seeds|Jimsonweed#seeds]]
 \| ![](https://github.com/Sollace/Psychedelicraft/blob/1.20.4/src/main/resources/assets/psychedelicraft/textures/item/jimsonweed_seed_pod.png) [[Seed Pod|Jimsonweed#seed-pod]]
 \| ![](https://github.com/Sollace/Psychedelicraft/blob/1.20.4/src/main/resources/assets/psychedelicraft/textures/item/jimsonweed_leaf.png) [[Leaves|Jimsonweed#leaves]]
@@ -83,7 +83,7 @@
 
 <tr><td></td><td>
 
-[[Belladonna|Nightshade]] (
+[[Belladonna]] (
 ![](https://github.com/Sollace/Psychedelicraft/blob/1.20.4/src/main/resources/assets/psychedelicraft/textures/item/belladonna_seeds.png) [[Seeds|Belladonna#seeds]]
 \| ![](https://github.com/Sollace/Psychedelicraft/blob/1.20.4/src/main/resources/assets/psychedelicraft/textures/item/belladonna_leaf.png) [[Leaves|Belladonna#leaves]]
 \+ ![](https://github.com/Sollace/Psychedelicraft/blob/1.20.4/src/main/resources/assets/psychedelicraft/textures/item/dried_belladonna_leaf.png) [[Dried|Belladonna#dried-leaves]]
@@ -92,7 +92,7 @@
 
 <tr><td></td><td>
 
-[[Tomato|Nightshade]] (
+[[Tomato]] (
 ![](https://github.com/Sollace/Psychedelicraft/blob/1.20.4/src/main/resources/assets/psychedelicraft/textures/item/tomato_seeds.png) [[Seeds|Tomato#seeds]]
 \| ![](https://github.com/Sollace/Psychedelicraft/blob/1.20.4/src/main/resources/assets/psychedelicraft/textures/item/tomato.png) [[Fruit|Tomato]]
 )
