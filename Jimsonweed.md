@@ -70,7 +70,7 @@ Dried jimsonweed leaves can be smoked using a [[Bong]] or a [[Smoking Pipe]].
 
 ## Refining into Drugs
 
-Jimsonweed is a source of [[Atropine]]. Both the seeds and pods can be can be combined with water in a mash tub to produce jimsonweed extract, with small amounts of atropine. In its base form this isn't very concentrated, so the fluid has to be concentrated into a perfume and then concentrated further to obtain stronger effects.
+Jimsonweed is a source of [[Atropine]]. Both the seeds and pods can be can be combined with water in a [[Bunsen Burner]] to produce jimsonweed extract, with small amounts of atropine. In its base form this isn't very concentrated, so the fluid has to be concentrated into a perfume and then concentrated further to obtain stronger effects.
 
 ### Purification
 
