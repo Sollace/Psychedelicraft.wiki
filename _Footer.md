@@ -120,7 +120,7 @@
 
 <tr><td></td><td>
 
-[[Agave|Plants#Agave]] (
+[[Agave]] (
 ![](https://github.com/Sollace/Psychedelicraft/blob/1.20.4/src/main/resources/assets/psychedelicraft/textures/item/agave_leaf.png) [[Leaves|Agave#leaves]]
 )
 
