@@ -59,3 +59,17 @@ Belladonna seeds are dropped when breaking the tomato plant, or can be crafted b
 
 To eat belladonna berries, press and hold use while it is selected in the hotbar. Eating one restores 1 (🍗) [hunger](https://minecraft.wiki/w/Hunger), 1.5 hunger [saturation](https://minecraft.wiki/w/Hunger#Mechanics).
 
+## Refining into Drugs
+
+Belladonna is a source of [[Atropine]]. Both the seeds, berries, and leaves can be can be combined with water in a [[Bunsen Burner]] to produce belladonna extract, with small amounts of atropine. In its base form this isn't very concentrated, so the fluid has to be concentrated into a perfume and then concentrated further to obtain stronger effects.
+### Purification
+
+> [!WARNING]
+> As of 1.21, all "extracts" fluids have to be processed using the bunsen burner instead of the distiller.
+
+| Times Distilled | Fluid | Effects Strength |
+| --------------- | ----- | ---------------- |
+| 0x | Belladonna Extract | Weak (<1%) |
+| 1x | Belladonna Perfume | Medium (25%) |
+| 2x | Belladonna Concentrate | Strong (50%) |
+| 4x | Atropine | Pure (100%) |
