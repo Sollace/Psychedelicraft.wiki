@@ -1,5 +1,7 @@
 <table align="right">
-<tr><td colspan="2"><img src="" width="300px" /></td></tr>
+<tr><td colspan="2"><img src="https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/images/mod/2d/block/jimsonweed.png" width="300px" /></td></tr>
+<tr><td colspan="2"><img src="https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/images/mod/2d/block/belladonna.png" width="300px" /></td></tr>
+<tr><td colspan="2"><img src="https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/images/mod/2d/block/tomato.png" width="300px" /></td></tr>
 <tr><td colspan="2">
 
 <img src="https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/images/mod/512/item/tomato_leaf.png" height="30px" title="Tomato Leaf" />
