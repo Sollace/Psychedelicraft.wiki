@@ -27,6 +27,6 @@ Morning Glory grows in its un-cultivated form naturally around the world. They c
 
 ## Farming
 
-Morning Glory can be farmed without breaking the plant by placing a wall of [[Lattice]] blocks next to it. The plant will connect to the lattice and slowly spread across it. Once flowers start appearing on the lattices, you can collect the flowers using shears. Each lattice block can drop between 3-4 morning glory flowers when collected.
+Morning Glory can be farmed without breaking the plant by placing a wall of [[Wooden-Lattice]] blocks next to it. The plant will connect to the lattice and slowly spread across it. Once flowers start appearing on the lattices, you can collect the flowers using shears. Each lattice block can drop between 3-4 morning glory flowers when collected.
 
 Both morning glory flowers and morning glory seeds contain small amounds of LSA which, after extracted, can be used to craft [[LSA Squares|LSD#LSA-Square]] and [[LSD Tablets|LSD#LSD-Tablet]].
