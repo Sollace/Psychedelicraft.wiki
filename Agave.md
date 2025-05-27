@@ -1,5 +1,5 @@
 <table align="right">
-<tr><td colspan="2"><img src="https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/images/mod/2d/block/jimsonweed.png" width="300px" /></td></tr>
+<tr><td colspan="2"><img src="https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/images/mod/3d/block/agave.png" width="300px" /></td></tr>
 <tr><td>ID</td><td>psychedelicraft:agave_plant</td></tr>
 <tr><td>Type</td><td>
 
