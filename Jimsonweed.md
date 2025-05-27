@@ -1,5 +1,5 @@
 <table align="right">
-<tr><td colspan="2"><img src="https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/images/mod/512/item/jimsonweed_leaf.png" height="300px" /></td></tr>
+<tr><td colspan="2"><img src="https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/images/mod/2d/block/jimsonweed.png" height="300px" /></td></tr>
 <tr><td colspan="2">
 
 [<img src="https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/images/mod/512/item/jimsonweed_seed_pod.png" height="30px" title="Seeds" />](#seed-pod)
