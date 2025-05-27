@@ -1,5 +1,12 @@
 <table align="right">
 <tr><td colspan="2"><img src="https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/images/mod/2d/block/tomato.png" height="300px" /></td></tr>
+<tr><td colspan="2">
+
+[<img src="https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/images/mod/512/item/tomato.png" height="30px" title="Fruit" />](#fruit)
+[<img src="https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/images/mod/512/item/tomato_seeds.png" height="30px" title="Seeds" />](#seeds)
+[<img src="https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/images/mod/512/item/tomato_leaf.png" height="30px" title="Leaves" />](#leaves)
+
+</td></tr>
 <tr><td>ID</td><td>psychedelicraft:tomato</td></tr>
 <tr><td>
 
