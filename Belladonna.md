@@ -1,5 +1,5 @@
 <table align="right">
-<tr><td colspan="2"><img src="https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/images/mod/2d/block/belladonna.png" height="300px" /></td></tr>
+<tr><td colspan="2"><img src="https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/images/mod/2d/block/belladonna.png" width="300px" /></td></tr>
 <tr><td>ID</td><td>psychedelicraft:belladonna</td></tr>
 <tr><td>
 
@@ -48,12 +48,18 @@ Belladonna plants can be harvested right-clicking (using) shears on them to farm
 
 ## Farming
 
-Belladonna can be farmed by hand or automatically using bonemeal which will simultaneously grow and harvest tomatoes (if it is already fully mature).
+<table align="right">
+<tr><td><img src="https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/images/mod/2d/block/belladonna_young.png" width="300px" /></td></tr>
+<tr><td>A young plant</td></tr>
+<tr><td><img src="https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/images/mod/2d/block/belladonna_full_grown.png" width="300px" /></td></tr>
+<tr><td>A fully grown plant</td></tr>
+</table>
 
-### Seeds
+Belladonna plants can be farmed by replanting their seeds on either farmland or on a [grass block](https://minecraft.wiki/w/Grass_Block) to grow a new plant. The plant will slowly progress through all four of its growth stages and on the last stage breaking the plant will drop both seeds and berries which can be used to again replant.
 
-Belladonna seeds are dropped when breaking the tomato plant, or can be crafted by placing a tomato in the crafting table. Tomato seeds can be planted on a [grass block](https://minecraft.wiki/w/Grass_Block) to grow a new plant.
+The fruit can also be harvested without breaking the plant by using bonemeal to force it to grow. When bonemeal is used the plant will simultaneously grow and harvest its fruit (if it is already fully mature).
 
+<br clear="right" />
 # Usage
 ## Eating
 
