@@ -29,7 +29,7 @@ Nightshade is the name given to a classification of multiple plant species that 
 
 ## Belladonna
 
-[[Belladonna]] is most commonly found in dark forest and flower forest biomes. These plants produce small berries that are toxic to consume due to the amount of atropine they contain. Their seeds and leaves can also be processed to extra atropine from. Due to their similar appearance, these plants can be easily confused for [[Tomatoes]] so extra care is recommended when working with them.
+[[Belladonna]] is most commonly found in dark forest and flower forest biomes. These plants produce small berries that are toxic to consume due to the amount of atropine they contain. Their seeds and leaves can also be processed to extra atropine from. Due to their similar appearance, these plants can be easily confused for [[Tomatoes|Tomato]] so extra care is recommended when working with them.
 
 ## Tomato
 
