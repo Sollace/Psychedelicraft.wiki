@@ -58,7 +58,7 @@ As an alternative to drying, fresh cannabis leaves can also be brewed into a ref
 
 | Ingredients | [Crafting](https://minecraft.wiki/w/Crafting) Recipe |
 | ----------- | --------------- |
-| Cannabis Leaf + [Water Bucket](https://minecraft.wiki/w/Water_Bucket) + [[Drink Receptical]] | ![peyote juice](https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/recipes/crafting/cannabis_tea_in_wooden_mug.svg) <br /> ![peyote juice](https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/recipes/crafting/cannabis_tea_in_stone_cup.svg) <br /> ![peyote juice](https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/recipes/crafting/cannabis_tea_in_glass_chalice.svg) <br /> ![peyote juice](https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/recipes/crafting/cannabis_tea_in_shot_glass.svg) <br /> ![peyote juice](https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/recipes/crafting/cannabis_tea_in_bottle.svg) |
+| Cannabis Leaf + [Water Bucket](https://minecraft.wiki/w/Water_Bucket) + [[Drink-Holders]] | ![peyote juice](https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/recipes/crafting/cannabis_tea_in_wooden_mug.svg) <br /> ![peyote juice](https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/recipes/crafting/cannabis_tea_in_stone_cup.svg) <br /> ![peyote juice](https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/recipes/crafting/cannabis_tea_in_glass_chalice.svg) <br /> ![peyote juice](https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/recipes/crafting/cannabis_tea_in_shot_glass.svg) <br /> ![peyote juice](https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/recipes/crafting/cannabis_tea_in_bottle.svg) |
 
 ## Smoking
 
