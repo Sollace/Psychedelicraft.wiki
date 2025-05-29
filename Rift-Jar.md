@@ -9,7 +9,7 @@
 <tr><td>Category</td><td>Containers</td></tr>
 </table>
 
-The rift jar is a special container created for containing [[dimensional rifts|Rift]]. They are also the only item that can be used to safely contain and handle [[Zero]].
+The rift jar is a special container created for containing [[dimensional rifts|Rift]]. They are also the only item that can be used to safely contain and handle [[Zero Matter|Rift#effects]].
 
 <br clear="right" />
 
@@ -33,19 +33,19 @@ Rift jars can be toggled between open and closed, and capturing and releasing by
 
 The flow into or out of the jar can be controlled by opening and closing the top lid by interacting (right-clicking) the block without holding the sneak button. Interacting whilst sneaking will switch it between capturing and releasing and will cause the tassle on the front to change position to indicate its state. 
 
-When the tassle is raised, the is releasing [[zero|Zero]] into the area, and when it is lowered the jar is in capture mode.
+When the tassle is raised, the is releasing [[zero matter|Rift#effects]] into the area, and when it is lowered the jar is in capture mode.
 
 ### Capture Mode
 
-An opened jar in capture mod can be used to collect [[zero||Zero]] from a nearby [[dimensional rift||Rift]]. Doing so will cause the rift to shrink and eventually close as [[zero|Zero]] is deposited into the jar.
+An opened jar in capture mod can be used to collect [[zero matter|Rift#effects]] from a nearby [[dimensional rift||Rift]]. Doing so will cause the rift to shrink and eventually close as [[zero matter|Rift#effects]] is deposited into the jar.
 
 ### Release Mode
 
-An opened jar in release mode will slowly leak [[zero|Zero]] into the surrounding area, which cause any nearby survival-mode players to experience their effects.
+An opened jar in release mode will slowly leak [[zero matter|Rift#effects]] into the surrounding area, which cause any nearby survival-mode players to experience their effects.
 
 ### Overloading
 
-[[Zero||Zero]] is an inherently dangerous substance, and storing it in large quantities becomes increasingly more risky as the jar fills. If using an already-full or nearly-full rift jar to capture a [[dimensional rift|Rift]] there is a chance that the jar may explode, releasing the [[rift|Rift]] energy contained within.
+[[zero matter|Rift#effects]] is an inherently dangerous substance, and storing it in large quantities becomes increasingly more risky as the jar fills. If using an already-full or nearly-full rift jar to capture a [[dimensional rift|Rift]] there is a chance that the jar may explode, releasing the [[rift|Rift]] energy contained within.
 
 
 
