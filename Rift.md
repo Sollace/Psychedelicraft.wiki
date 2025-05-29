@@ -31,4 +31,7 @@ Rifts are an optional part of the mod and their spawning can be turned off or ad
 
 # Effects
 
-Rifts are the primary source of [[Zero Matter]].
+Rifts are the primary source of Zero Matter which has the effect of turning the player's vision into a matrix-esque representation of what they're looking at. Zero is a pseudo-fluid (i.e. not a real fluid) that can be collected from rifts using a [[Rift Jar]], as well as released again to trigger the effect when desired.
+
+
+<img src="https://raw.githubusercontent.com/wiki/Sollace/Psychedelicraft/images/mod/2d/effect/zero.png?1" height="300px" />
