@@ -15,7 +15,7 @@ The Rift is a Neutral / Hostile Entity. Its only effects are vision related and 
 
 # Spawning
 
-Rifts can randomly spawn around the player every 216000 ticks. Players who get to close to them will slowly gain the [[Zero Matter]] drug effect, which will gradually impair their ability to see for a short duration or so long as they are within range of the rift's effects.
+Rifts can randomly spawn around the player every 216000 ticks. Players who get to close to them will slowly gain the [[Zero Matter|Rift#effects]] drug effect, which will gradually impair their ability to see for a short duration or so long as they are within range of the rift's effects.
 
 ## Manual Release
 
