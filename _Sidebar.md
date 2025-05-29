@@ -7,6 +7,9 @@
 ## [[Items]]
 - [[Obsidian Bottle]]
 
+## Entities
+- [[Rift]]
+
 ### [[Drink-Holders]]
    - [[Wooden Mug]]
    - [[Stone Cup]]
