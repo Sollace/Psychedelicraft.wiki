@@ -18,6 +18,8 @@ Wodden barrels are a type of block and contraption added by Psychedelicraft whic
 
 One Wine Barrel can fill 15 [[Glass Chalices|Glass-Chalice]].
 
+It comes in all major wood type types: [oak](https://minecraft.wiki/w/Oak), [spruce](https://minecraft.wiki/w/Spruce), [birch](https://minecraft.wiki/w/Birch), [jungle](https://minecraft.wiki/w/Jungle), [acacia](https://minecraft.wiki/w/Acacia), and [dark oak](https://minecraft.wiki/w/Dark_oak).
+
 <br clear="right" />
 
 # Obtaining
