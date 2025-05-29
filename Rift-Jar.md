@@ -37,7 +37,7 @@ When the tassle is raised, the is releasing [[zero matter|Rift#effects]] into th
 
 ### Capture Mode
 
-An opened jar in capture mod can be used to collect [[zero matter|Rift#effects]] from a nearby [[dimensional rift||Rift]]. Doing so will cause the rift to shrink and eventually close as [[zero matter|Rift#effects]] is deposited into the jar.
+An opened jar in capture mod can be used to collect [[zero matter|Rift#effects]] from a nearby [[dimensional rift|Rift]]. Doing so will cause the rift to shrink and eventually close as [[zero matter|Rift#effects]] is deposited into the jar.
 
 ### Release Mode
 
