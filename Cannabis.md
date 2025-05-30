@@ -27,7 +27,7 @@ Cannabis is a type of crop most commonly found in [forests](https://minecraft.wi
 
 ## Natural Generation
 
-Small patches of cannabis can be found growing in the overworld in colder climates and around hills, forests, and plains biomes. It is rare to find, which may require some exploration before you come across one.
+Small patches of cannabis can be found growing in the overworld in hills, forests, and plains biomes. It is rare to find, which may require some exploration before you come across one.
 
 Alternatively they can also be found growing in [plains villages](https://minecraft.wiki/w/Village#Plains) where they spawn in hothouses together with the [[Drug Dealer]] [Villager](https://minecraft.wiki/w/Villager) and its [workstation](https://minecraft.wiki/w/Workstation)
 
