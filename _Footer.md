@@ -45,8 +45,8 @@
 <tr><td></td><td>
 
 [[Hops]] (
-![](https://github.com/Sollace/Psychedelicraft/blob/1.20.4/src/main/resources/assets/psychedelicraft/textures/item/hop_seeds.png) [[Seeds|Hop#seeds]]
-\| ![](https://github.com/Sollace/Psychedelicraft/blob/1.20.4/src/main/resources/assets/psychedelicraft/textures/item/hop_cones.png) [[Cones|Hop#cones]]
+![](https://github.com/Sollace/Psychedelicraft/blob/1.20.4/src/main/resources/assets/psychedelicraft/textures/item/hop_seeds.png) [[Seeds|Hops#seeds]]
+\| ![](https://github.com/Sollace/Psychedelicraft/blob/1.20.4/src/main/resources/assets/psychedelicraft/textures/item/hop_cones.png) [[Cones|Hops#cones]]
 )
 
 <tr><td></td><td>
