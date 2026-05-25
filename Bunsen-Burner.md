@@ -53,4 +53,4 @@ Simplest setup for a solid end-product ([[Crystal Meth|Methamphetamine]], [[LSD 
 
 ## Important
 
-Do not leave an empty bottle placed on top of an active burner, as the burner will start overheating and may cause the bottle to break/explode. This does not happen during an active reaction, as the burner temperature is locked at 90°.
+Do not leave an empty bottle placed on top of an active burner, as the burner will start overheating and may cause the bottle to break. This does not happen during an active reaction, as the burner temperature is locked at 90°.
