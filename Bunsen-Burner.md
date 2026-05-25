@@ -42,12 +42,12 @@ To set up a boiling reaction, one would need:
 
 ## Examples
 
-Simplest setup for a liquid end-product ([[Morphine|Morphine]], [[Liquid LSD|Acid]]):
+Simplest setup for a liquid end-product ([[Morphine|Morphine]], [[Liquid LSD|LSD#Liquid-LSD]]):
 
 <img src="https://i.imgur.com/wIaHZ0D.png?1" height="400px" />
 
 
-Simplest setup for a solid end-product ([[Crystal Meth|Meth]], [[LSD Tablet|Acid]]):
+Simplest setup for a solid end-product ([[Crystal Meth|Methamphetamine]], [[LSD Tablet|LSD#LSD-Tablet]]):
 
 <img src="https://i.imgur.com/8vt8hEQ.png?1" height="500px" />
 
