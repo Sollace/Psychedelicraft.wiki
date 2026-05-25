@@ -72,7 +72,7 @@ Upon reaching certain maturity values, the drinks will then take on a different 
 | ---- | --- | ----- |
 | After placement | 0 | Wine Grape Wash |
 | 30 Minutes | 1 (young) | Young Grape Wine |
-| 90 Minutes | 4 (aged) | Slightly Aged Grape Wine |
+| 120 Minutes | 4 (aged) | Slightly Aged Grape Wine |
 | 240 Minutes | 8 (mature) | Aged Grape Wine |
 | 420 Minutes | 14 (Very Mature) | Well Aged Grape Wine |
 | 480 Minutes | 16 (Very Mature) | Grape Vinegar |
