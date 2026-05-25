@@ -113,7 +113,7 @@
 
 <tr><td></td><td>
 
-[[Morning Glory|Plants#morning-glory]] (
+[[Morning Glory|Morning-Glory]] (
 ![](https://github.com/Sollace/Psychedelicraft/blob/1.20.4/src/main/resources/assets/psychedelicraft/textures/item/morning_glory.png) [[Flowers|Morning-Glory#flowers]]
 \| ![](https://github.com/Sollace/Psychedelicraft/blob/1.20.4/src/main/resources/assets/psychedelicraft/textures/item/morning_glory_seeds.png) [[Seeds|Morning-Glory#seeds]]
 )
