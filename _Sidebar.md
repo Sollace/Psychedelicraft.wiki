@@ -3,6 +3,7 @@
  - [[Fermentation|Wooden-Vat#wort--juice-production]]
  - [[Distillation|Distiller#distillation]]
  - [[Maturation|Barrel#maturation]]
+ - [[Boiling|Bunsen-Burner#boiling]]
  - [[Crafting Basics and FAQ]]
 ## [[Items]]
 - [[Obsidian Bottle]]
