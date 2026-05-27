@@ -67,15 +67,15 @@ To eat belladonna berries, press and hold use while it is selected in the hotbar
 
 ## Refining into Drugs
 
-Belladonna is a source of [[Atropine]]. Both the seeds, berries, and leaves can be can be combined with water in a [[Bunsen Burner]] to produce belladonna extract, with small amounts of atropine. In its base form this isn't very concentrated, so the fluid has to be concentrated into a perfume and then concentrated further to obtain stronger effects.
+Belladonna is a source of [[Atropine]]. Both the seeds, berries, and leaves can be combined with water in a [[Bunsen Burner]] to produce belladonna extract, with small amounts of atropine. In its base form this isn't very concentrated, so the fluid has to be concentrated into a perfume and then concentrated further to obtain stronger effects.
 ### Purification
 
 > [!WARNING]
 > As of 1.21, all "extracts" fluids have to be processed using the bunsen burner instead of the distiller.
 
-| Times Distilled | Fluid | Effects Strength |
-| --------------- | ----- | ---------------- |
-| 0x | Belladonna Extract | Weak (<1%) |
-| 1x | Belladonna Perfume | Medium (25%) |
-| 2x | Belladonna Concentrate | Strong (50%) |
-| 4x | Atropine | Pure (100%) |
+| Times Distilled | Fluid | Effects Strength | Amount |
+| --------------- | ----- | ---------------- | ------ |
+| 0x | Belladonna Extract | Weak (<1%) | 2L |
+| 1x | Belladonna Perfume | Medium (25%) | 1L |
+| 2x | Belladonna Concentrate | Strong (50%) | 500mL |
+| 3x | Atropine | Pure (100%) | 250mL |
