@@ -24,7 +24,7 @@ The Glass Tube is a glass fluid pipe added by Psychedelicraft. It is used to mov
 
 | Ingredients | [Crafting](https://minecraft.wiki/w/Crafting) Recipe |
 | ----------- | --------------- |
-| [Glass Pane](https://minecraft.wiki/w/Glass_Pane) | ![glass_tube](https://github.com/user-attachments/assets/21cf2e84-545d-4d07-bfad-f8fe30bc6ec6) |
+| 6x [Glass Pane](https://minecraft.wiki/w/Glass_Pane) | ![glass_tube](https://github.com/user-attachments/assets/21cf2e84-545d-4d07-bfad-f8fe30bc6ec6) |
 
 # Usage
 
