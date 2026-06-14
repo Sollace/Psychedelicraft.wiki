@@ -14,7 +14,7 @@
 </td></tr>
 </table>
 
-The Distiller is part of the family of fluid contraptions added by Psychedelicraft to help with processing and storing fluids. It is the primary means of strengthening already fermented fluids by [[distilling|Alcohol_Preparation#Distillation]] them into a more refined product.
+The Distiller is part of the family of fluid contraptions added by Psychedelicraft to help with processing and storing fluids. It is the primary means of strengthening already fermented fluids by [[distilling|Distiller#distillation]] them into a more refined product.
 
 <br clear="right" />
 
