@@ -14,7 +14,7 @@
 </td></tr>
 </table>
 
-The Flask is part of the family of fluid contraptions added by Psychedelicraft to help with processing and storing fluids. It's a complementary block and can be connected horizontally with a [[Distiller|Distiller]] to capture the by-products of the [[distillation|Alcohol_Preparation#Distillation]] process.
+The Flask is part of the family of fluid contraptions added by Psychedelicraft to help with processing and storing fluids. It's a complementary block and can be connected horizontally with a [[Distiller|Distiller]] to capture the by-products of the [[distillation|Distiller#distillation]] process.
 
 <br clear="right" />
 
