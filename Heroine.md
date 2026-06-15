@@ -15,7 +15,7 @@ Heroine is a solid drug produced by crystallizing [Poppy](https://minecraft.wiki
 
 # Obtaining
 
-## Tray Hardening
+## [[Tray Hardening|Bunsen-Burner#boiling]]
 
 Pipe [[Morphine|Morphine]] fluid or [Poppy](https://minecraft.wiki/w/Poppy) from a [[Bunsen Burner|Bunsen-Burner]] into a [[Tray|Tray]], wait for it to harden and collect the crystals.
 
