@@ -11,7 +11,7 @@ Morphine is a chemical fluid extracted from [poppies](https://minecraft.wiki/w/P
 
 # Obtaining
 
-## From Poppy
+## [[From Poppy|Bunsen-Burner#boiling]]
 
 Boil a [poppy](https://minecraft.wiki/w/Poppy) with [water](https://minecraft.wiki/w/Water) in a bottle on a [[Bunsen Burner|Bunsen-Burner]] connected to a [[flask|Flask]], then wait for it all to evaporate into the [[flask|Flask]].
 
