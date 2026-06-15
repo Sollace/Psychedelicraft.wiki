@@ -5,8 +5,25 @@
  - [[Maturation|Barrel#maturation]]
  - [[Boiling|Bunsen-Burner#boiling]]
  - [[Crafting Basics and FAQ]]
-## [[Items]]
+
+## Drugs
+- [[Cannabis]]
+- [[Cigarette]]
+- [[Cocaine|Coca#powder]]
+- [[Crystal Meth|Crystal-Meth]]
+- [[Hash Muffin|Hash-Muffin]]
+- [[Heroine]]
+- [[Joint]]
+- [[LSD Tablet|LSD-Tablet]]
+- [[Magic Mushrooms|Magic-Mushrooms]]
+- [[Morphine]]
+- [[Peyote]]
+- [[Tobacco]]
+
+## [Items](https://minecraft.wiki/w/Item)
 - [[Obsidian Bottle]]
+- [[Bong]]
+- [[Rift Jar|Rift-Jar]]
 
 ## Entities
 - [[Rift]]
