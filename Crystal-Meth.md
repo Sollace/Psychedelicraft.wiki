@@ -15,7 +15,7 @@ Crystal Meth is a solid drug produced by crystallizing [[Morning Glory\|Morning-
 
 # Obtaining
 
-## Tray Hardening
+## [[Tray Hardening|Bunsen-Burner#boiling]]
 
 Pipe [[Morning Glory\|Morning-Glory]], [[Morning Glory Extract\|Morning-Glory#Purification]] or [[Morning Glory Perfume\|Morning-Glory#Purification]] from a [[Bunsen Burner|Bunsen-Burner]] into a [[Tray|Tray]] and then Collect the hardened crystals.
 
