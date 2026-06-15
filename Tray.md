@@ -66,7 +66,7 @@ The tray is placed at the **output** end of a bunsen burner pipe line — the op
 
 ## Impurities
 
-Some tray recipes are affected by **impurities** carried through the pipe from the bunsen burner. For example, [[Crystal Meth|Crystal-Meth]] can be made into **Blue Crystal Meth** when lapis lazuli impurity is present in the fluid.
+Some tray recipes are affected by **impurities** carried through the pipe from the bunsen burner. For example, [[Crystal Meth|Crystal-Meth]] can be made into [[Blue Crystal Meth|Crystal-Meth#Blue-Crystal-Meth]] when lapis lazuli impurity is present in the fluid.
 
 ## Pipe Connection
 
