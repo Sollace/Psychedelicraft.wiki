@@ -15,7 +15,7 @@ The LSD Tablet is a solid drug produced by crystallizing [Morning Glory Concentr
 
 # Obtaining
 
-## Tray Hardening
+## [[Tray Hardening|Bunsen-Burner#boiling]]
 
 Pipe [Morning Glory Concentrate](https://github.com/Sollace/Psychedelicraft/wiki/Morning-Glory#Purification) or [[Acid|Morning-Glory#Purification]] from a [[Bunsen Burner|Bunsen-Burner]] into a [[Tray|Tray]] and wait for it to harden and collect the crystals.
 
