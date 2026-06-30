@@ -60,7 +60,9 @@ Belladonna plants can be farmed by replanting their seeds on either farmland or 
 The fruit can also be harvested without breaking the plant by using bonemeal to force it to grow. When bonemeal is used the plant will simultaneously grow and harvest its fruit (if it is already fully mature).
 
 <br clear="right" />
+
 # Usage
+
 ## Eating
 
 To eat belladonna berries, press and hold use while it is selected in the hotbar. Eating one restores 1 (🍗) [hunger](https://minecraft.wiki/w/Hunger), 1.5 hunger [saturation](https://minecraft.wiki/w/Hunger#Mechanics).
